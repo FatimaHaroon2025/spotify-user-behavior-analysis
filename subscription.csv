@@ -1,0 +1,521 @@
+﻿UserID,spotify_subscription_plan,premium_sub_willingness,preffered_premium_plan_type,preffered_premium_plan_cost
+1,Free (ad-supported),Yes,Family Plan,179
+2,Free (ad-supported),Yes,Individual Plan,119
+3,Free (ad-supported),Yes,Student Plan,59
+4,Free (ad-supported),No,No Plan,0
+5,Free (ad-supported),No,No Plan,0
+6,Free (ad-supported),No,No Plan,0
+7,Free (ad-supported),No,No Plan,0
+8,Free (ad-supported),No,No Plan,0
+9,Free (ad-supported),Yes,Individual Plan,119
+10,Free (ad-supported),No,No Plan,0
+11,Free (ad-supported),No,No Plan,0
+12,Free (ad-supported),No,No Plan,0
+13,Free (ad-supported),No,No Plan,0
+14,Free (ad-supported),No,No Plan,0
+15,Free (ad-supported),Yes,No Plan,0
+16,Free (ad-supported),No,No Plan,0
+17,Free (ad-supported),Yes,Individual Plan,119
+18,Free (ad-supported),No,No Plan,0
+19,Free (ad-supported),No,No Plan,0
+20,Free (ad-supported),Yes,Individual Plan,119
+21,Free (ad-supported),No,No Plan,0
+22,Free (ad-supported),Yes,Individual Plan,119
+23,Free (ad-supported),No,No Plan,0
+24,Premium (paid subscription),Yes,Individual Plan,119
+25,Premium (paid subscription),Yes,Family Plan,179
+26,Free (ad-supported),No,No Plan,0
+27,Premium (paid subscription),Yes,Student Plan,59
+28,Free (ad-supported),No,No Plan,0
+29,Free (ad-supported),No,No Plan,0
+30,Free (ad-supported),No,No Plan,0
+31,Free (ad-supported),No,No Plan,0
+32,Free (ad-supported),No,No Plan,0
+33,Free (ad-supported),No,No Plan,0
+34,Free (ad-supported),Yes,No Plan,0
+35,Free (ad-supported),No,No Plan,0
+36,Free (ad-supported),No,No Plan,0
+37,Free (ad-supported),No,No Plan,0
+38,Free (ad-supported),Yes,Individual Plan,119
+39,Free (ad-supported),No,No Plan,0
+40,Free (ad-supported),No,No Plan,0
+41,Free (ad-supported),No,No Plan,0
+42,Free (ad-supported),No,No Plan,0
+43,Free (ad-supported),Yes,Student Plan,59
+44,Free (ad-supported),No,No Plan,0
+45,Free (ad-supported),No,No Plan,0
+46,Free (ad-supported),No,No Plan,0
+47,Free (ad-supported),No,No Plan,0
+48,Free (ad-supported),Yes,Student Plan,59
+49,Free (ad-supported),No,No Plan,0
+50,Premium (paid subscription),Yes,Individual Plan,119
+51,Free (ad-supported),No,No Plan,0
+52,Free (ad-supported),No,No Plan,0
+53,Free (ad-supported),Yes,Individual Plan,119
+54,Free (ad-supported),No,No Plan,0
+55,Free (ad-supported),No,No Plan,0
+56,Free (ad-supported),No,No Plan,0
+57,Free (ad-supported),No,No Plan,0
+58,Free (ad-supported),No,No Plan,0
+59,Free (ad-supported),No,No Plan,0
+60,Premium (paid subscription),Yes,Family Plan,179
+61,Free (ad-supported),Yes,No Plan,0
+62,Free (ad-supported),No,No Plan,0
+63,Free (ad-supported),No,No Plan,0
+64,Free (ad-supported),No,No Plan,0
+65,Free (ad-supported),No,No Plan,0
+66,Free (ad-supported),No,No Plan,0
+67,Premium (paid subscription),Yes,Individual Plan,119
+68,Premium (paid subscription),Yes,Individual Plan,119
+69,Free (ad-supported),No,No Plan,0
+70,Free (ad-supported),Yes,Individual Plan,119
+71,Free (ad-supported),No,No Plan,0
+72,Free (ad-supported),No,No Plan,0
+73,Free (ad-supported),No,No Plan,0
+74,Free (ad-supported),No,No Plan,0
+75,Premium (paid subscription),No,No Plan,0
+76,Premium (paid subscription),Yes,Student Plan,59
+77,Free (ad-supported),Yes,Duo plan,149
+78,Free (ad-supported),Yes,Individual Plan,119
+79,Free (ad-supported),Yes,Individual Plan,119
+80,Free (ad-supported),Yes,Duo plan,149
+81,Free (ad-supported),No,No Plan,0
+82,Free (ad-supported),Yes,Duo plan,149
+83,Free (ad-supported),No,No Plan,0
+84,Free (ad-supported),Yes,Individual Plan,119
+85,Free (ad-supported),No,No Plan,0
+86,Free (ad-supported),Yes,Duo plan,149
+87,Free (ad-supported),No,No Plan,0
+88,Free (ad-supported),No,No Plan,0
+89,Free (ad-supported),Yes,Individual Plan,119
+90,Free (ad-supported),No,No Plan,0
+91,Free (ad-supported),Yes,Individual Plan,119
+92,Premium (paid subscription),Yes,Individual Plan,119
+93,Free (ad-supported),No,No Plan,0
+94,Free (ad-supported),No,No Plan,0
+95,Free (ad-supported),No,No Plan,0
+96,Free (ad-supported),No,No Plan,0
+97,Free (ad-supported),No,No Plan,0
+98,Free (ad-supported),No,No Plan,0
+99,Premium (paid subscription),Yes,Individual Plan,119
+100,Premium (paid subscription),Yes,Individual Plan,119
+101,Premium (paid subscription),Yes,Individual Plan,119
+102,Free (ad-supported),No,Student Plan,59
+103,Free (ad-supported),No,No Plan,0
+104,Free (ad-supported),No,No Plan,0
+105,Free (ad-supported),No,No Plan,0
+106,Free (ad-supported),No,No Plan,0
+107,Free (ad-supported),No,No Plan,0
+108,Free (ad-supported),No,No Plan,0
+109,Free (ad-supported),No,No Plan,0
+110,Premium (paid subscription),Yes,Duo plan,149
+111,Free (ad-supported),No,No Plan,0
+112,Free (ad-supported),No,No Plan,0
+113,Free (ad-supported),No,No Plan,0
+114,Free (ad-supported),No,No Plan,0
+115,Free (ad-supported),No,No Plan,0
+116,Free (ad-supported),No,No Plan,0
+117,Premium (paid subscription),No,No Plan,0
+118,Premium (paid subscription),No,No Plan,0
+119,Free (ad-supported),No,No Plan,0
+120,Free (ad-supported),No,No Plan,0
+121,Free (ad-supported),No,No Plan,0
+122,Free (ad-supported),Yes,Duo plan,149
+123,Free (ad-supported),No,No Plan,0
+124,Free (ad-supported),No,No Plan,0
+125,Free (ad-supported),Yes,Individual Plan,119
+126,Free (ad-supported),No,No Plan,0
+127,Free (ad-supported),No,No Plan,0
+128,Free (ad-supported),Yes,Student Plan,59
+129,Free (ad-supported),No,No Plan,0
+130,Free (ad-supported),No,No Plan,0
+131,Free (ad-supported),No,No Plan,0
+132,Free (ad-supported),No,No Plan,0
+133,Free (ad-supported),No,No Plan,0
+134,Free (ad-supported),No,No Plan,0
+135,Free (ad-supported),Yes,Student Plan,59
+136,Free (ad-supported),No,No Plan,0
+137,Free (ad-supported),Yes,Individual Plan,119
+138,Free (ad-supported),No,No Plan,0
+139,Free (ad-supported),No,No Plan,0
+140,Free (ad-supported),No,No Plan,0
+141,Premium (paid subscription),Yes,Family Plan,179
+142,Free (ad-supported),No,No Plan,0
+143,Free (ad-supported),No,No Plan,0
+144,Premium (paid subscription),Yes,Individual Plan,119
+145,Free (ad-supported),No,No Plan,0
+146,Free (ad-supported),No,No Plan,0
+147,Premium (paid subscription),No,No Plan,0
+148,Free (ad-supported),No,No Plan,0
+149,Free (ad-supported),No,No Plan,0
+150,Free (ad-supported),No,No Plan,0
+151,Free (ad-supported),No,No Plan,0
+152,Free (ad-supported),Yes,Duo plan,149
+153,Free (ad-supported),Yes,Student Plan,59
+154,Free (ad-supported),No,No Plan,0
+155,Premium (paid subscription),Yes,Family Plan,179
+156,Free (ad-supported),No,No Plan,0
+157,Premium (paid subscription),Yes,Individual Plan,119
+158,Free (ad-supported),No,No Plan,0
+159,Free (ad-supported),No,No Plan,0
+160,Free (ad-supported),No,No Plan,0
+161,Free (ad-supported),No,No Plan,0
+162,Premium (paid subscription),Yes,Individual Plan,119
+163,Free (ad-supported),No,No Plan,0
+164,Free (ad-supported),No,No Plan,0
+165,Free (ad-supported),No,No Plan,0
+166,Free (ad-supported),Yes,Duo plan,149
+167,Premium (paid subscription),Yes,Family Plan,179
+168,Premium (paid subscription),Yes,Duo plan,149
+169,Free (ad-supported),Yes,Duo plan,149
+170,Free (ad-supported),Yes,Duo plan,149
+171,Free (ad-supported),No,No Plan,0
+172,Free (ad-supported),No,No Plan,0
+173,Premium (paid subscription),No,No Plan,0
+174,Premium (paid subscription),Yes,Duo plan,149
+175,Free (ad-supported),Yes,Family Plan,179
+176,Free (ad-supported),No,No Plan,0
+177,Free (ad-supported),Yes,Student Plan,59
+178,Premium (paid subscription),Yes,Duo plan,149
+179,Free (ad-supported),Yes,Duo plan,149
+180,Free (ad-supported),Yes,Duo plan,149
+181,Free (ad-supported),Yes,Family Plan,179
+182,Free (ad-supported),Yes,Family Plan,179
+183,Free (ad-supported),No,No Plan,0
+184,Premium (paid subscription),Yes,Family Plan,179
+185,Free (ad-supported),No,No Plan,0
+186,Free (ad-supported),No,No Plan,0
+187,Premium (paid subscription),No,No Plan,0
+188,Free (ad-supported),No,No Plan,0
+189,Free (ad-supported),No,No Plan,0
+190,Free (ad-supported),No,No Plan,0
+191,Free (ad-supported),No,No Plan,0
+192,Free (ad-supported),No,No Plan,0
+193,Free (ad-supported),No,No Plan,0
+194,Free (ad-supported),No,No Plan,0
+195,Free (ad-supported),No,No Plan,0
+196,Premium (paid subscription),Yes,Duo plan,149
+197,Free (ad-supported),No,No Plan,0
+198,Free (ad-supported),No,No Plan,0
+199,Free (ad-supported),Yes,Student Plan,59
+200,Free (ad-supported),No,No Plan,0
+201,Free (ad-supported),No,No Plan,0
+202,Free (ad-supported),No,No Plan,0
+203,Free (ad-supported),No,No Plan,0
+204,Premium (paid subscription),Yes,No Plan,0
+205,Free (ad-supported),Yes,Student Plan,59
+206,Free (ad-supported),No,No Plan,0
+207,Free (ad-supported),No,No Plan,0
+208,Free (ad-supported),No,No Plan,0
+209,Free (ad-supported),No,No Plan,0
+210,Free (ad-supported),No,No Plan,0
+211,Free (ad-supported),No,No Plan,0
+212,Free (ad-supported),Yes,Individual Plan,119
+213,Free (ad-supported),No,No Plan,0
+214,Free (ad-supported),Yes,Student Plan,59
+215,Free (ad-supported),No,No Plan,0
+216,Free (ad-supported),No,No Plan,0
+217,Free (ad-supported),No,No Plan,0
+218,Free (ad-supported),No,No Plan,0
+219,Free (ad-supported),No,No Plan,0
+220,Premium (paid subscription),Yes,Individual Plan,119
+221,Free (ad-supported),No,Student Plan,59
+222,Free (ad-supported),Yes,Student Plan,59
+223,Free (ad-supported),No,Student Plan,59
+224,Free (ad-supported),No,Student Plan,59
+225,Free (ad-supported),No,No Plan,0
+226,Free (ad-supported),Yes,Individual Plan,119
+227,Free (ad-supported),No,Student Plan,59
+228,Free (ad-supported),No,Family Plan,179
+229,Free (ad-supported),No,Individual Plan,119
+230,Free (ad-supported),No,Student Plan,59
+231,Free (ad-supported),No,No Plan,0
+232,Free (ad-supported),No,Student Plan,59
+233,Free (ad-supported),No,Student Plan,59
+234,Free (ad-supported),Yes,Individual Plan,119
+235,Premium (paid subscription),No,Duo plan,149
+236,Free (ad-supported),No,Duo plan,149
+237,Free (ad-supported),Yes,Individual Plan,119
+238,Free (ad-supported),No,No Plan,0
+239,Free (ad-supported),Yes,Duo plan,149
+240,Free (ad-supported),No,No Plan,0
+241,Free (ad-supported),No,Student Plan,59
+242,Free (ad-supported),No,No Plan,0
+243,Free (ad-supported),No,Individual Plan,119
+244,Premium (paid subscription),Yes,Individual Plan,119
+245,Free (ad-supported),No,Student Plan,59
+246,Free (ad-supported),No,Student Plan,59
+247,Premium (paid subscription),Yes,Student Plan,59
+248,Free (ad-supported),No,Duo plan,149
+249,Free (ad-supported),No,No Plan,0
+250,Premium (paid subscription),Yes,Individual Plan,119
+251,Free (ad-supported),No,Individual Plan,119
+252,Free (ad-supported),No,Student Plan,59
+253,Free (ad-supported),No,Student Plan,59
+254,Free (ad-supported),No,No Plan,0
+255,Free (ad-supported),No,Duo plan,149
+256,Free (ad-supported),No,Student Plan,59
+257,Free (ad-supported),Yes,Individual Plan,119
+258,Free (ad-supported),No,Individual Plan,119
+259,Free (ad-supported),No,Individual Plan,119
+260,Free (ad-supported),No,Duo plan,149
+261,Premium (paid subscription),Yes,Family Plan,179
+262,Free (ad-supported),No,Student Plan,59
+263,Free (ad-supported),No,No Plan,0
+264,Free (ad-supported),Yes,Duo plan,149
+265,Free (ad-supported),No,No Plan,0
+266,Free (ad-supported),No,Student Plan,59
+267,Free (ad-supported),No,Student Plan,59
+268,Free (ad-supported),No,No Plan,0
+269,Free (ad-supported),Yes,Student Plan,59
+270,Free (ad-supported),No,Student Plan,59
+271,Free (ad-supported),No,No Plan,0
+272,Free (ad-supported),No,No Plan,0
+273,Free (ad-supported),Yes,Individual Plan,119
+274,Premium (paid subscription),Yes,Duo plan,149
+275,Free (ad-supported),Yes,Duo plan,149
+276,Free (ad-supported),Yes,Individual Plan,119
+277,Free (ad-supported),Yes,Individual Plan,119
+278,Free (ad-supported),Yes,Duo plan,149
+279,Premium (paid subscription),Yes,Duo plan,149
+280,Free (ad-supported),Yes,Student Plan,59
+281,Free (ad-supported),Yes,Duo plan,149
+282,Free (ad-supported),Yes,Duo plan,149
+283,Free (ad-supported),Yes,Duo plan,149
+284,Premium (paid subscription),Yes,Duo plan,149
+285,Premium (paid subscription),Yes,Individual Plan,119
+286,Free (ad-supported),Yes,Family Plan,179
+287,Premium (paid subscription),No,Duo plan,149
+288,Free (ad-supported),No,Duo plan,149
+289,Premium (paid subscription),No,Family Plan,179
+290,Premium (paid subscription),Yes,Duo plan,149
+291,Premium (paid subscription),Yes,Individual Plan,119
+292,Free (ad-supported),No,Duo plan,149
+293,Free (ad-supported),Yes,Family Plan,179
+294,Free (ad-supported),No,Family Plan,179
+295,Premium (paid subscription),No,Duo plan,149
+296,Free (ad-supported),No,Duo plan,149
+297,Premium (paid subscription),Yes,Duo plan,149
+298,Free (ad-supported),No,Duo plan,149
+299,Premium (paid subscription),No,Family Plan,179
+300,Premium (paid subscription),Yes,Duo plan,149
+301,Free (ad-supported),No,Individual Plan,119
+302,Premium (paid subscription),Yes,Duo plan,149
+303,Free (ad-supported),Yes,Individual Plan,119
+304,Free (ad-supported),No,No Plan,0
+305,Premium (paid subscription),Yes,Duo plan,149
+306,Premium (paid subscription),No,Family Plan,179
+307,Free (ad-supported),Yes,Duo plan,149
+308,Premium (paid subscription),Yes,Duo plan,149
+309,Premium (paid subscription),No,Duo plan,149
+310,Free (ad-supported),Yes,Duo plan,149
+311,Free (ad-supported),Yes,Duo plan,149
+312,Free (ad-supported),No,Duo plan,149
+313,Premium (paid subscription),No,Individual Plan,119
+314,Premium (paid subscription),Yes,Individual Plan,119
+315,Premium (paid subscription),No,Family Plan,179
+316,Free (ad-supported),No,Duo plan,149
+317,Premium (paid subscription),No,Family Plan,179
+318,Premium (paid subscription),Yes,Family Plan,179
+319,Free (ad-supported),Yes,Duo plan,149
+320,Premium (paid subscription),Yes,Duo plan,149
+321,Free (ad-supported),Yes,Family Plan,179
+322,Free (ad-supported),No,Student Plan,59
+323,Free (ad-supported),No,Individual Plan,119
+324,Free (ad-supported),Yes,Individual Plan,119
+325,Free (ad-supported),No,No Plan,0
+326,Free (ad-supported),No,No Plan,0
+327,Free (ad-supported),No,Student Plan,59
+328,Free (ad-supported),No,No Plan,0
+329,Free (ad-supported),Yes,Student Plan,59
+330,Free (ad-supported),Yes,Student Plan,59
+331,Free (ad-supported),Yes,Individual Plan,119
+332,Free (ad-supported),No,Individual Plan,119
+333,Free (ad-supported),Yes,Individual Plan,119
+334,Free (ad-supported),No,No Plan,0
+335,Free (ad-supported),No,Student Plan,59
+336,Free (ad-supported),No,No Plan,0
+337,Free (ad-supported),No,Individual Plan,119
+338,Free (ad-supported),Yes,Individual Plan,119
+339,Free (ad-supported),No,Individual Plan,119
+340,Free (ad-supported),No,No Plan,0
+341,Free (ad-supported),No,No Plan,0
+342,Free (ad-supported),No,Duo plan,149
+343,Premium (paid subscription),Yes,Individual Plan,119
+344,Free (ad-supported),No,Student Plan,59
+345,Free (ad-supported),No,Individual Plan,119
+346,Free (ad-supported),No,Student Plan,59
+347,Free (ad-supported),Yes,No Plan,0
+348,Free (ad-supported),No,Individual Plan,119
+349,Premium (paid subscription),Yes,Student Plan,59
+350,Free (ad-supported),No,Student Plan,59
+351,Free (ad-supported),Yes,Duo plan,149
+352,Free (ad-supported),No,Student Plan,59
+353,Premium (paid subscription),Yes,Individual Plan,119
+354,Free (ad-supported),No,Student Plan,59
+355,Free (ad-supported),No,Individual Plan,119
+356,Free (ad-supported),No,No Plan,0
+357,Free (ad-supported),No,No Plan,0
+358,Free (ad-supported),No,No Plan,0
+359,Free (ad-supported),No,Student Plan,59
+360,Free (ad-supported),No,No Plan,0
+361,Free (ad-supported),Yes,Duo plan,149
+362,Premium (paid subscription),Yes,Individual Plan,119
+363,Free (ad-supported),No,Student Plan,59
+364,Free (ad-supported),No,Duo plan,149
+365,Free (ad-supported),No,No Plan,0
+366,Free (ad-supported),No,No Plan,0
+367,Free (ad-supported),Yes,Student Plan,59
+368,Free (ad-supported),No,Student Plan,59
+369,Free (ad-supported),No,Individual Plan,119
+370,Free (ad-supported),No,Individual Plan,119
+371,Free (ad-supported),No,Student Plan,59
+372,Free (ad-supported),No,Student Plan,59
+373,Free (ad-supported),No,Student Plan,59
+374,Free (ad-supported),No,Family Plan,179
+375,Free (ad-supported),No,Student Plan,59
+376,Free (ad-supported),Yes,Student Plan,59
+377,Free (ad-supported),No,Individual Plan,119
+378,Free (ad-supported),No,Student Plan,59
+379,Free (ad-supported),No,No Plan,0
+380,Free (ad-supported),Yes,Family Plan,179
+381,Free (ad-supported),No,Individual Plan,119
+382,Free (ad-supported),Yes,Student Plan,59
+383,Premium (paid subscription),Yes,Individual Plan,119
+384,Free (ad-supported),Yes,Student Plan,59
+385,Free (ad-supported),No,Student Plan,59
+386,Free (ad-supported),No,No Plan,0
+387,Free (ad-supported),No,Student Plan,59
+388,Free (ad-supported),Yes,Individual Plan,119
+389,Free (ad-supported),No,Student Plan,59
+390,Free (ad-supported),No,Student Plan,59
+391,Free (ad-supported),No,Student Plan,59
+392,Free (ad-supported),No,Student Plan,59
+393,Free (ad-supported),No,No Plan,0
+394,Free (ad-supported),Yes,Duo plan,149
+395,Premium (paid subscription),Yes,Individual Plan,119
+396,Free (ad-supported),No,Student Plan,59
+397,Free (ad-supported),No,No Plan,0
+398,Free (ad-supported),No,No Plan,0
+399,Free (ad-supported),No,Student Plan,59
+400,Free (ad-supported),No,Student Plan,59
+401,Free (ad-supported),Yes,Duo plan,149
+402,Free (ad-supported),No,No Plan,0
+403,Free (ad-supported),No,Student Plan,59
+404,Free (ad-supported),No,No Plan,0
+405,Free (ad-supported),No,No Plan,0
+406,Free (ad-supported),No,Individual Plan,119
+407,Free (ad-supported),No,Duo plan,149
+408,Free (ad-supported),Yes,Family Plan,179
+409,Free (ad-supported),No,Individual Plan,119
+410,Free (ad-supported),No,Student Plan,59
+411,Free (ad-supported),Yes,Student Plan,59
+412,Free (ad-supported),No,Student Plan,59
+413,Premium (paid subscription),Yes,Individual Plan,119
+414,Free (ad-supported),No,Student Plan,59
+415,Free (ad-supported),No,No Plan,0
+416,Free (ad-supported),No,Individual Plan,119
+417,Free (ad-supported),No,No Plan,0
+418,Free (ad-supported),Yes,Student Plan,59
+419,Free (ad-supported),No,No Plan,0
+420,Free (ad-supported),No,Student Plan,59
+421,Free (ad-supported),Yes,Duo plan,149
+422,Free (ad-supported),No,Individual Plan,119
+423,Free (ad-supported),No,No Plan,0
+424,Free (ad-supported),No,Student Plan,59
+425,Premium (paid subscription),Yes,Individual Plan,119
+426,Free (ad-supported),No,Student Plan,59
+427,Free (ad-supported),No,Student Plan,59
+428,Free (ad-supported),No,Individual Plan,119
+429,Free (ad-supported),Yes,Student Plan,59
+430,Premium (paid subscription),Yes,Student Plan,59
+431,Free (ad-supported),Yes,Duo plan,149
+432,Free (ad-supported),No,Duo plan,149
+433,Free (ad-supported),No,Student Plan,59
+434,Premium (paid subscription),Yes,Individual Plan,119
+435,Free (ad-supported),No,No Plan,0
+436,Free (ad-supported),No,Student Plan,59
+437,Free (ad-supported),No,No Plan,0
+438,Free (ad-supported),No,Student Plan,59
+439,Free (ad-supported),No,Duo plan,149
+440,Free (ad-supported),No,No Plan,0
+441,Free (ad-supported),No,Duo plan,149
+442,Free (ad-supported),No,Student Plan,59
+443,Free (ad-supported),No,Individual Plan,119
+444,Premium (paid subscription),Yes,Individual Plan,119
+445,Free (ad-supported),Yes,Family Plan,179
+446,Free (ad-supported),No,No Plan,0
+447,Free (ad-supported),No,No Plan,0
+448,Free (ad-supported),No,No Plan,0
+449,Free (ad-supported),No,No Plan,0
+450,Premium (paid subscription),Yes,Student Plan,59
+451,Free (ad-supported),No,Student Plan,59
+452,Free (ad-supported),No,No Plan,0
+453,Free (ad-supported),Yes,Individual Plan,119
+454,Free (ad-supported),No,Family Plan,179
+455,Free (ad-supported),No,No Plan,0
+456,Free (ad-supported),No,No Plan,0
+457,Free (ad-supported),Yes,Family Plan,179
+458,Free (ad-supported),No,Student Plan,59
+459,Free (ad-supported),No,No Plan,0
+460,Free (ad-supported),No,Family Plan,179
+461,Free (ad-supported),Yes,Student Plan,59
+462,Free (ad-supported),No,Student Plan,59
+463,Premium (paid subscription),Yes,Individual Plan,119
+464,Free (ad-supported),No,No Plan,0
+465,Free (ad-supported),Yes,Duo plan,149
+466,Premium (paid subscription),No,Individual Plan,119
+467,Premium (paid subscription),Yes,Individual Plan,119
+468,Premium (paid subscription),No,Duo plan,149
+469,Free (ad-supported),Yes,Family Plan,179
+470,Premium (paid subscription),Yes,Individual Plan,119
+471,Free (ad-supported),No,Duo plan,149
+472,Free (ad-supported),Yes,Individual Plan,119
+473,Free (ad-supported),Yes,Family Plan,179
+474,Free (ad-supported),No,Duo plan,149
+475,Free (ad-supported),Yes,Individual Plan,119
+476,Premium (paid subscription),Yes,Individual Plan,119
+477,Premium (paid subscription),Yes,Individual Plan,119
+478,Premium (paid subscription),Yes,Individual Plan,119
+479,Premium (paid subscription),No,Family Plan,179
+480,Premium (paid subscription),No,Duo plan,149
+481,Free (ad-supported),No,Duo plan,149
+482,Premium (paid subscription),No,Family Plan,179
+483,Free (ad-supported),No,Family Plan,179
+484,Free (ad-supported),Yes,Duo plan,149
+485,Free (ad-supported),Yes,Duo plan,149
+486,Free (ad-supported),Yes,Duo plan,149
+487,Premium (paid subscription),No,Duo plan,149
+488,Premium (paid subscription),Yes,Family Plan,179
+489,Free (ad-supported),Yes,Family Plan,179
+490,Free (ad-supported),No,Duo plan,149
+491,Free (ad-supported),Yes,Family Plan,179
+492,Premium (paid subscription),Yes,Family Plan,179
+493,Free (ad-supported),No,Individual Plan,119
+494,Free (ad-supported),No,Duo plan,149
+495,Premium (paid subscription),No,Duo plan,149
+496,Free (ad-supported),Yes,Individual Plan,119
+497,Free (ad-supported),Yes,Individual Plan,119
+498,Premium (paid subscription),Yes,Student Plan,59
+499,Free (ad-supported),No,Duo plan,149
+500,Free (ad-supported),Yes,Family Plan,179
+501,Premium (paid subscription),Yes,Duo plan,149
+502,Free (ad-supported),Yes,Duo plan,149
+503,Premium (paid subscription),No,No Plan,0
+504,Free (ad-supported),No,Duo plan,149
+505,Premium (paid subscription),Yes,Student Plan,59
+506,Free (ad-supported),Yes,Duo plan,149
+507,Premium (paid subscription),Yes,Duo plan,149
+508,Free (ad-supported),No,Duo plan,149
+509,Premium (paid subscription),Yes,Duo plan,149
+510,Free (ad-supported),No,No Plan,0
+511,Premium (paid subscription),Yes,Individual Plan,119
+512,Free (ad-supported),No,Student Plan,59
+513,Free (ad-supported),Yes,Individual Plan,119
+514,Free (ad-supported),No,No Plan,0
+515,Free (ad-supported),No,No Plan,0
+516,Free (ad-supported),Yes,Student Plan,59
+517,Free (ad-supported),Yes,Student Plan,59
+518,Free (ad-supported),No,Student Plan,59
+519,Premium (paid subscription),Yes,Individual Plan,119
+520,Premium (paid subscription),Yes,Student Plan,59

@@ -1,0 +1,521 @@
+﻿UserID,fav_pod_genre,preffered_pod_format,pod_host_preference,preffered_pod_duration,pod_variety_satisfaction
+1,Comedy,Interview,Both,Both,Ok
+2,Comedy,Interview,Both,None,Satisfied
+3,Sports,Interview,None,Both,Satisfied
+4,None,None,None,None,Ok
+5,Lifestyle and Health,Story telling,Well known individuals,Both,Ok
+6,None,None,None,None,Ok
+7,None,None,None,None,Ok
+8,Lifestyle and Health,Conversational,Both,Longer,Satisfied
+9,Comedy,Story telling,Well known individuals,Shorter,Satisfied
+10,None,None,None,None,Ok
+11,Lifestyle and Health,Story telling,Both,Both,Satisfied
+12,Comedy,Interview,Both,Shorter,Ok
+13,Lifestyle and Health,Story telling,Well known individuals,Shorter,Ok
+14,Comedy,Story telling,Well known individuals,Shorter,Ok
+15,Lifestyle and Health,Educational,Well known individuals,Shorter,Very Satisfied
+16,None,None,None,None,Very Dissatisfied
+17,Comedy,Educational,Well known individuals,Longer,Satisfied
+18,None,None,None,None,Ok
+19,None,None,None,None,Ok
+20,None,None,None,Shorter,Ok
+21,None,None,None,None,Ok
+22,None,None,None,None,Ok
+23,Comedy,Story telling,Well known individuals,Shorter,Satisfied
+24,Comedy,Interview,Both,Shorter,Very Satisfied
+25,Lifestyle and Health,Conversational,Both,Both,Ok
+26,None,None,None,None,Ok
+27,Lifestyle and Health,Story telling,Both,Longer,Satisfied
+28,None,None,None,None,Very Dissatisfied
+29,None,None,None,None,Ok
+30,Comedy,Conversational,Both,Longer,Satisfied
+31,Lifestyle and Health,Conversational,Well known individuals,Longer,Satisfied
+32,Comedy,Interview,Well known individuals,Both,Satisfied
+33,None,None,None,None,Ok
+34,Comedy,Conversational,Both,Both,Ok
+35,Comedy,Story telling,Well known individuals,Shorter,Ok
+36,None,None,None,None,Ok
+37,Business,Story telling,Both,Shorter,Ok
+38,Comedy,Conversational,Well known individuals,Shorter,Satisfied
+39,Comedy,Story telling,Both,Shorter,Satisfied
+40,None,Interview,Both,Shorter,Ok
+41,Comedy,None,Both,Shorter,Ok
+42,None,Conversational,Both,Both,Ok
+43,Comedy,Conversational,Both,Longer,Very Satisfied
+44,Health and Fitness,Interview,Well known individuals,Longer,Very Satisfied
+45,Comedy,Story telling,None,Both,Satisfied
+46,None,None,None,None,Ok
+47,Lifestyle and Health,Conversational,Both,Both,Ok
+48,Food and cooking,Interview,Both,Shorter,Satisfied
+49,Comedy,None,Well known individuals,Shorter,Ok
+50,Comedy,Story telling,unknown Podcasters,Shorter,Very Satisfied
+51,Health and Fitness,Educational,Both,Shorter,Dissatisfied
+52,Comedy,Story telling,Both,Shorter,Ok
+53,None,None,None,None,Ok
+54,Lifestyle and Health,Story telling,Both,Shorter,Very Satisfied
+55,Lifestyle and Health,Educational,Well known individuals,Shorter,Satisfied
+56,None,None,None,None,Ok
+57,Lifestyle and Health,Educational,Both,Shorter,Ok
+58,Comedy,Story telling,None,None,Satisfied
+59,Comedy,Story telling,Both,Shorter,Satisfied
+60,None,None,None,None,Satisfied
+61,Sports,Conversational,Well known individuals,Both,Satisfied
+62,None,None,None,None,Ok
+63,Sports,Story telling,Both,Shorter,Ok
+64,Lifestyle and Health,Interview,Both,Shorter,Satisfied
+65,None,None,None,None,Ok
+66,None,None,None,None,Ok
+67,Comedy,Conversational,Both,Both,Very Satisfied
+68,Comedy,Story telling,Both,Shorter,Satisfied
+69,Food and cooking,Story telling,Both,Shorter,Ok
+70,None,None,None,None,Ok
+71,Lifestyle and Health,Interview,Both,Both,Satisfied
+72,None,None,None,None,Ok
+73,Lifestyle and Health,Conversational,Well known individuals,Shorter,Very Satisfied
+74,Comedy,Conversational,Both,Both,Ok
+75,Health and Fitness,Interview,Well known individuals,Longer,Ok
+76,Food and cooking,Story telling,Both,Longer,Satisfied
+77,Lifestyle and Health,Conversational,unknown Podcasters,Both,Very Satisfied
+78,Comedy,Educational,None,Shorter,Ok
+79,Health and Fitness,Story telling,Both,Longer,Very Satisfied
+80,Lifestyle and Health,Conversational,unknown Podcasters,Longer,Satisfied
+81,None,None,None,None,Ok
+82,Food and cooking,Story telling,Well known individuals,Shorter,Ok
+83,Comedy,Conversational,Well known individuals,Shorter,Satisfied
+84,Health and Fitness,Story telling,unknown Podcasters,Longer,Satisfied
+85,Comedy,None,Both,Shorter,Ok
+86,Sports,Interview,Both,Both,Very Satisfied
+87,Sports,Conversational,unknown Podcasters,Both,Ok
+88,None,None,None,None,Ok
+89,Comedy,Educational,Well known individuals,Both,Very Satisfied
+90,Lifestyle and Health,Story telling,unknown Podcasters,Shorter,Satisfied
+91,Comedy,Story telling,Both,Shorter,Satisfied
+92,Lifestyle and Health,None,Both,Longer,Satisfied
+93,None,None,None,None,Ok
+94,Comedy,Conversational,Both,Shorter,Very Satisfied
+95,Food and cooking,Story telling,None,None,Ok
+96,Everything,Story telling,Well known individuals,Both,Ok
+97,Sports,None,Both,Shorter,Ok
+98,None,None,None,None,Ok
+99,Comedy,Story telling,Well known individuals,Shorter,Satisfied
+100,None,None,None,None,Ok
+101,None,Story telling,None,None,Very Satisfied
+102,None,Story telling,None,None,Ok
+103,Lifestyle and Health,Educational,Well known individuals,Shorter,Satisfied
+104,None,None,None,None,Ok
+105,None,Interview,None,None,Ok
+106,None,Educational,Both,Shorter,Satisfied
+107,None,None,None,None,Ok
+108,None,Educational,Well known individuals,Shorter,Ok
+109,Comedy,Story telling,Well known individuals,Shorter,Ok
+110,Lifestyle and Health,Educational,Both,Shorter,Very Satisfied
+111,None,None,None,None,Ok
+112,None,None,None,None,Ok
+113,None,Interview,None,None,Ok
+114,Comedy,Conversational,None,Shorter,Very Satisfied
+115,None,None,None,None,Ok
+116,Health and Fitness,Conversational,Both,Shorter,Satisfied
+117,None,None,None,None,Ok
+118,Informative stuff,Conversational,Well known individuals,Longer,Ok
+119,Lifestyle and Health,Conversational,Both,Shorter,Ok
+120,Lifestyle and Health,Story telling,Both,Shorter,Dissatisfied
+121,None,None,None,None,Ok
+122,Comedy,Conversational,Well known individuals,Shorter,Ok
+123,Comedy,Conversational,Well known individuals,Shorter,Satisfied
+124,Health and Fitness,Conversational,Well known individuals,Shorter,Satisfied
+125,None,None,None,None,Ok
+126,Lifestyle and Health,Conversational,unknown Podcasters,Both,Dissatisfied
+127,Lifestyle and Health,Conversational,Both,Shorter,Satisfied
+128,None,None,None,None,Ok
+129,Comedy,Story telling,Both,Shorter,Satisfied
+130,Lifestyle and Health,Conversational,Well known individuals,Shorter,Satisfied
+131,Health and Fitness,Conversational,Both,Shorter,Ok
+132,None,None,None,None,Ok
+133,None,None,None,None,Ok
+134,None,None,None,None,Ok
+135,None,None,None,None,Ok
+136,Lifestyle and Health,Educational,Well known individuals,Both,Satisfied
+137,None,None,None,None,Ok
+138,Food and cooking,Interview,Well known individuals,Shorter,Very Satisfied
+139,None,None,None,None,Ok
+140,Lifestyle and Health,Conversational,Both,Shorter,Satisfied
+141,Health and Fitness,Story telling,Both,Both,Satisfied
+142,Lifestyle and Health,Conversational,Well known individuals,Shorter,Satisfied
+143,Lifestyle and Health,Educational,Both,Both,Satisfied
+144,Lifestyle and Health,Conversational,Well known individuals,Shorter,Very Satisfied
+145,Comedy,Conversational,Well known individuals,Shorter,Ok
+146,Comedy,Interview,Both,Shorter,Satisfied
+147,Comedy,Story telling,Both,Both,Ok
+148,None,None,None,None,Ok
+149,Sports,Educational,unknown Podcasters,Both,Ok
+150,Comedy,Story telling,unknown Podcasters,Shorter,Very Satisfied
+151,None,None,None,None,Ok
+152,Food and cooking,Educational,Well known individuals,Both,Satisfied
+153,None,None,None,None,Ok
+154,Food and cooking,Conversational,Both,Shorter,Ok
+155,Sports,Conversational,Well known individuals,Longer,Very Satisfied
+156,Comedy,Conversational,Both,Shorter,Ok
+157,Lifestyle and Health,Educational,None,None,Ok
+158,Sports,None,Well known individuals,Shorter,Ok
+159,None,None,None,None,Ok
+160,Lifestyle and Health,Story telling,Well known individuals,Shorter,Very Satisfied
+161,Sports,Educational,Both,Longer,Satisfied
+162,None,None,None,None,Ok
+163,Lifestyle and Health,Conversational,Both,Both,Ok
+164,Comedy,Conversational,Well known individuals,Shorter,Ok
+165,Comedy,Interview,Well known individuals,Shorter,Very Satisfied
+166,Health and Fitness,Story telling,unknown Podcasters,Both,Satisfied
+167,Sports,Interview,Well known individuals,Shorter,Satisfied
+168,Health and Fitness,Story telling,unknown Podcasters,Longer,Ok
+169,Health and Fitness,Story telling,unknown Podcasters,Both,Ok
+170,Lifestyle and Health,Educational,Both,Both,Satisfied
+171,Lifestyle and Health,Story telling,Both,Shorter,Ok
+172,Food and cooking,Story telling,unknown Podcasters,Longer,Ok
+173,Health and Fitness,Interview,unknown Podcasters,Longer,Satisfied
+174,Lifestyle and Health,Interview,Well known individuals,Both,Ok
+175,Health and Fitness,Interview,unknown Podcasters,Both,Ok
+176,Health and Fitness,Interview,unknown Podcasters,Both,Dissatisfied
+177,Food and cooking,Interview,unknown Podcasters,Longer,Ok
+178,Health and Fitness,Story telling,unknown Podcasters,Both,Dissatisfied
+179,Sports,Story telling,Both,Longer,Ok
+180,Health and Fitness,Interview,unknown Podcasters,Longer,Ok
+181,Health and Fitness,Interview,unknown Podcasters,Longer,Ok
+182,Health and Fitness,Educational,Both,Both,Ok
+183,Sports,Story telling,Both,Longer,Dissatisfied
+184,Health and Fitness,Story telling,Both,Longer,Satisfied
+185,Lifestyle and Health,Conversational,Both,Both,Dissatisfied
+186,Lifestyle and Health,Interview,Well known individuals,Both,Very Satisfied
+187,Health and Fitness,Educational,unknown Podcasters,Longer,Ok
+188,None,None,None,None,Ok
+189,Comedy,Story telling,Both,Shorter,Satisfied
+190,Comedy,Story telling,Both,Shorter,Satisfied
+191,None,None,None,None,Ok
+192,Health and Fitness,Conversational,Well known individuals,Both,Satisfied
+193,Comedy,Interview,Well known individuals,Shorter,Ok
+194,Comedy,Conversational,Both,Shorter,Ok
+195,None,None,None,None,Ok
+196,Food and cooking,Educational,Well known individuals,Shorter,Satisfied
+197,Comedy,Interview,Well known individuals,Shorter,Satisfied
+198,Lifestyle and Health,Story telling,Both,Shorter,Ok
+199,None,None,None,None,Ok
+200,Lifestyle and Health,Educational,Well known individuals,Both,Satisfied
+201,None,None,None,None,Ok
+202,Lifestyle and Health,Story telling,Well known individuals,Shorter,Ok
+203,None,None,None,None,Ok
+204,Comedy,Conversational,Well known individuals,Shorter,Satisfied
+205,None,None,None,None,Ok
+206,Comedy,Interview,Well known individuals,Shorter,Ok
+207,None,None,None,None,Ok
+208,Comedy,Conversational,Well known individuals,Both,Very Satisfied
+209,Lifestyle and Health,Story telling,Both,Both,Satisfied
+210,Lifestyle and Health,Story telling,Both,Shorter,Ok
+211,Health and Fitness,Interview,Well known individuals,Shorter,Satisfied
+212,None,None,None,None,Ok
+213,None,None,None,None,Ok
+214,Comedy,Story telling,Both,Shorter,Very Satisfied
+215,None,None,Both,None,Dissatisfied
+216,None,None,None,None,Satisfied
+217,None,None,None,None,Ok
+218,None,None,None,None,Ok
+219,Lifestyle and Health,Interview,Well known individuals,Shorter,Satisfied
+220,Lifestyle and Health,Educational,Well known individuals,Shorter,Very Satisfied
+221,Comedy,Conversational,Well known individuals,Both,Ok
+222,Lifestyle and Health,Conversational,Both,Shorter,Ok
+223,Lifestyle and Health,Conversational,Both,Shorter,Dissatisfied
+224,Health and Fitness,Conversational,Both,Shorter,Satisfied
+225,Food and cooking,None,None,None,Ok
+226,None,None,None,None,Ok
+227,None,Educational,unknown Podcasters,Shorter,Ok
+228,None,Story telling,unknown Podcasters,Longer,Satisfied
+229,None,None,None,None,Very Dissatisfied
+230,None,None,None,None,Ok
+231,Sports,None,Both,Shorter,Satisfied
+232,None,Interview,Well known individuals,Longer,Satisfied
+233,Comedy,Story telling,Both,Both,Very Satisfied
+234,Comedy,Story telling,Both,Shorter,Satisfied
+235,None,None,None,None,Very Dissatisfied
+236,Comedy,Story telling,Both,Shorter,Satisfied
+237,Health and Fitness,Story telling,Well known individuals,Shorter,Very Satisfied
+238,None,None,Well known individuals,Shorter,Satisfied
+239,Dance and Relevant cases ,Conversational,unknown Podcasters,Shorter,Satisfied
+240,Comedy,Interview,Well known individuals,Shorter,Ok
+241,None,Conversational,Well known individuals,Shorter,Ok
+242,Comedy,Story telling,Well known individuals,Shorter,Ok
+243,Comedy,Story telling,Both,Shorter,Satisfied
+244,Lifestyle and Health,Conversational,Well known individuals,Shorter,Ok
+245,None,None,None,None,Very Dissatisfied
+246,None,None,None,None,Very Dissatisfied
+247,Lifestyle and Health,Educational,Both,Shorter,Satisfied
+248,Comedy,Story telling,Both,Both,Satisfied
+249,Sports,None,Both,Both,Very Satisfied
+250,Technology,Educational,Both,Shorter,Ok
+251,None,None,None,None,Ok
+252,Health and Fitness,Conversational,Well known individuals,Shorter,Satisfied
+253,General knowledge ,Story telling,Both,Both,Satisfied
+254,Lifestyle and Health,Story telling,Well known individuals,Shorter,Ok
+255,None,None,None,None,Ok
+256,None,Educational,Both,Shorter,Ok
+257,Health and Fitness,Educational,Well known individuals,Longer,Satisfied
+258,None,Story telling,Both,Both,Ok
+259,None,None,None,None,Ok
+260,Lifestyle and Health,Conversational,unknown Podcasters,Shorter,Ok
+261,Comedy,Conversational,Both,Both,Satisfied
+262,None,Story telling,None,Shorter,Very Dissatisfied
+263,Sports,Conversational,Both,Both,Very Satisfied
+264,Lifestyle and Health,Interview,Both,Shorter,Dissatisfied
+265,Spiritual and devotional,Story telling,Both,Shorter,Satisfied
+266,None,None,None,Both,Satisfied
+267,Comedy,Interview,Well known individuals,Both,Satisfied
+268,Comedy,Conversational,Both,Shorter,Satisfied
+269,Comedy,Conversational,Both,Shorter,Ok
+270,Comedy,Conversational,unknown Podcasters,Shorter,Satisfied
+271,Comedy,Story telling,Both,Shorter,Ok
+272,None,None,None,None,Ok
+273,Lifestyle and Health,Educational,Well known individuals,Both,Satisfied
+274,Sports,Story telling,unknown Podcasters,Both,Ok
+275,Sports,Interview,Well known individuals,Longer,Ok
+276,Health and Fitness,Interview,unknown Podcasters,Longer,Satisfied
+277,Health and Fitness,Interview,unknown Podcasters,Both,Ok
+278,Lifestyle and Health,Interview,unknown Podcasters,Longer,Satisfied
+279,Health and Fitness,Interview,unknown Podcasters,Longer,Satisfied
+280,Health and Fitness,Educational,Well known individuals,Shorter,Very Satisfied
+281,Lifestyle and Health,Interview,Well known individuals,Longer,Satisfied
+282,Health and Fitness,Story telling,unknown Podcasters,Longer,Ok
+283,Health and Fitness,Story telling,unknown Podcasters,Both,Satisfied
+284,Health and Fitness,Interview,unknown Podcasters,Longer,Satisfied
+285,Health and Fitness,Story telling,Both,Longer,Satisfied
+286,Sports,Interview,unknown Podcasters,Shorter,Ok
+287,Health and Fitness,Interview,unknown Podcasters,Longer,Very Satisfied
+288,Sports,Interview,unknown Podcasters,Both,Ok
+289,Health and Fitness,Story telling,unknown Podcasters,Longer,Satisfied
+290,Health and Fitness,Story telling,unknown Podcasters,Longer,Satisfied
+291,Health and Fitness,Story telling,Both,Longer,Ok
+292,Sports,Conversational,unknown Podcasters,Longer,Ok
+293,Health and Fitness,Story telling,unknown Podcasters,Longer,Ok
+294,Health and Fitness,Story telling,unknown Podcasters,Both,Ok
+295,Sports,Interview,unknown Podcasters,Longer,Ok
+296,Health and Fitness,Interview,unknown Podcasters,Longer,Satisfied
+297,Health and Fitness,Story telling,Both,Both,Dissatisfied
+298,Health and Fitness,Interview,Well known individuals,Both,Ok
+299,Health and Fitness,Story telling,unknown Podcasters,Both,Satisfied
+300,Health and Fitness,Interview,Both,Longer,Satisfied
+301,Health and Fitness,None,Both,Shorter,Ok
+302,Health and Fitness,Interview,unknown Podcasters,Longer,Satisfied
+303,Health and Fitness,Story telling,unknown Podcasters,Both,Satisfied
+304,Comedy,Conversational,Well known individuals,Longer,Ok
+305,Lifestyle and Health,Educational,unknown Podcasters,Longer,Dissatisfied
+306,Health and Fitness,Story telling,unknown Podcasters,Both,Dissatisfied
+307,Lifestyle and Health,Interview,unknown Podcasters,Longer,Satisfied
+308,Health and Fitness,Story telling,unknown Podcasters,Both,Ok
+309,Health and Fitness,Interview,unknown Podcasters,Both,Ok
+310,Lifestyle and Health,Educational,unknown Podcasters,Both,Ok
+311,Sports,Story telling,unknown Podcasters,Both,Ok
+312,Health and Fitness,Interview,unknown Podcasters,Longer,Ok
+313,Lifestyle and Health,Story telling,Well known individuals,Shorter,Very Satisfied
+314,Lifestyle and Health,Story telling,unknown Podcasters,Longer,Very Satisfied
+315,Sports,Story telling,unknown Podcasters,Longer,Satisfied
+316,Sports,Story telling,Both,Longer,Ok
+317,Sports,Conversational,Both,Longer,Ok
+318,Health and Fitness,Story telling,unknown Podcasters,Longer,Satisfied
+319,Sports,Story telling,unknown Podcasters,Both,Ok
+320,Sports,Interview,Both,Longer,Ok
+321,Health and Fitness,Educational,unknown Podcasters,Both,Satisfied
+322,Health and Fitness,Educational,Well known individuals,Shorter,Ok
+323,None,None,None,None,Ok
+324,Lifestyle and Health,Educational,Well known individuals,Shorter,Satisfied
+325,None,None,None,None,Ok
+326,None,None,None,None,Ok
+327,None,None,None,None,Ok
+328,Comedy,Story telling,unknown Podcasters,Shorter,Very Satisfied
+329,Lifestyle and Health,Conversational,Well known individuals,Shorter,Ok
+330,None,None,None,None,Satisfied
+331,None,Story telling,None,None,Ok
+332,None,None,None,None,Ok
+333,Finance related and current affairs,Story telling,Both,Shorter,Ok
+334,Food and cooking,None,None,None,Ok
+335,Comedy,None,None,Shorter,Ok
+336,None,Story telling,Both,Both,Satisfied
+337,Comedy,Conversational,Well known individuals,Both,Ok
+338,Lifestyle and Health,Educational,Both,Both,Very Satisfied
+339,Comedy,Conversational,Both,Shorter,Satisfied
+340,None,None,None,None,Ok
+341,None,None,None,None,Ok
+342,Lifestyle and Health,Story telling,Both,Both,Ok
+343,Comedy,Story telling,Both,Shorter,Ok
+344,None,None,None,None,Satisfied
+345,Murder Mystery ,Story telling,Both,Both,Ok
+346,Health and Fitness,Interview,Well known individuals,Shorter,Ok
+347,Comedy,Conversational,Both,Shorter,Ok
+348,Health and Fitness,Story telling,Well known individuals,Shorter,Ok
+349,Comedy,Story telling,Both,Both,Ok
+350,None,None,None,None,Dissatisfied
+351,Food and cooking,Conversational,Both,Both,Ok
+352,Comedy,Story telling,Both,Shorter,Ok
+353,Lifestyle and Health,Conversational,Both,Both,Ok
+354,Comedy,Story telling,Both,Shorter,Ok
+355,Comedy,None,None,None,Dissatisfied
+356,Health and Fitness,Story telling,Both,Both,Ok
+357,Comedy,Conversational,Both,Both,Ok
+358,"Political, informative, topics that interests me",Conversational,Both,Both,Ok
+359,Comedy,Story telling,Both,Shorter,Ok
+360,Lifestyle and Health,Story telling,Well known individuals,Shorter,Ok
+361,Sports,Educational,Well known individuals,Shorter,Dissatisfied
+362,None,Conversational,Well known individuals,Shorter,Satisfied
+363,None,None,None,None,Ok
+364,Comedy,Story telling,Both,Shorter,Satisfied
+365,None,None,None,None,Ok
+366,Lifestyle and Health,Conversational,Well known individuals,Both,Satisfied
+367,None,None,None,None,Ok
+368,Comedy,Conversational,Both,Shorter,Satisfied
+369,Lifestyle and Health,Interview,Well known individuals,Shorter,Satisfied
+370,None,None,None,None,Ok
+371,None,None,None,None,Ok
+372,Sports,Interview,Both,Shorter,Ok
+373,None,None,None,None,Satisfied
+374,Comedy,Conversational,Well known individuals,Shorter,Ok
+375,Novels,Story telling,Both,Both,Satisfied
+376,Lifestyle and Health,Conversational,Both,Shorter,Satisfied
+377,Food and cooking,Conversational,unknown Podcasters,Shorter,Ok
+378,Lifestyle and Health,Story telling,Well known individuals,Shorter,Satisfied
+379,None,Conversational,Both,Shorter,Satisfied
+380,Health and Fitness,Story telling,Both,Shorter,Very Satisfied
+381,Lifestyle and Health,Story telling,Well known individuals,Shorter,Ok
+382,None,None,None,None,Very Dissatisfied
+383,Lifestyle and Health,Conversational,Both,Shorter,Ok
+384,Comedy,Story telling,Both,Shorter,Satisfied
+385,None,None,None,None,Satisfied
+386,Comedy,Story telling,Both,Shorter,Ok
+387,None,None,None,None,Ok
+388,Lifestyle and Health,Interview,Well known individuals,Shorter,Ok
+389,None,None,Well known individuals,Shorter,Ok
+390,Food and cooking,Educational,Both,Shorter,Ok
+391,Lifestyle and Health,Conversational,Both,Longer,Satisfied
+392,None,Educational,None,Both,Ok
+393,None,None,Well known individuals,Shorter,Ok
+394,None,None,None,None,Ok
+395,Lifestyle and Health,Story telling,unknown Podcasters,Shorter,Ok
+396,Lifestyle and Health,Conversational,Well known individuals,Shorter,Ok
+397,Health and Fitness,Conversational,Both,Shorter,Ok
+398,Food and cooking,Conversational,Both,Shorter,Satisfied
+399,Food and cooking,Conversational,Both,Shorter,Ok
+400,Comedy,Story telling,None,None,Ok
+401,None,None,None,None,Satisfied
+402,Comedy,Conversational,Both,Shorter,Ok
+403,Sports,Story telling,Both,Shorter,Ok
+404,Comedy,Story telling,Both,Shorter,Ok
+405,None,None,None,None,Ok
+406,None,None,None,None,Ok
+407,Health and Fitness,Story telling,unknown Podcasters,Both,Ok
+408,None,None,None,Shorter,Ok
+409,None,None,None,None,Ok
+410,None,None,None,None,Ok
+411,Comedy,Story telling,unknown Podcasters,Both,Ok
+412,Health and Fitness,Story telling,Both,Longer,Very Satisfied
+413,None,None,None,None,Ok
+414,Lifestyle and Health,Conversational,Well known individuals,Longer,Satisfied
+415,Comedy,Story telling,Both,Both,Very Satisfied
+416,Comedy,Educational,Well known individuals,Shorter,Very Satisfied
+417,None,None,None,None,Ok
+418,None,None,None,None,Satisfied
+419,Lifestyle and Health,Conversational,Well known individuals,Shorter,Very Satisfied
+420,Lifestyle and Health,Story telling,Both,Shorter,Satisfied
+421,None,Conversational,Both,Both,Satisfied
+422,None,None,None,None,Very Dissatisfied
+423,None,None,None,None,Ok
+424,Comedy,None,None,Both,Ok
+425,Comedy,Story telling,Both,Shorter,Satisfied
+426,None,None,None,None,Ok
+427,None,None,None,None,Ok
+428,None,None,None,None,Satisfied
+429,None,None,None,None,Ok
+430,Lifestyle and Health,Conversational,Both,Both,Very Satisfied
+431,Lifestyle and Health,Conversational,Both,Shorter,Ok
+432,Food and cooking,Conversational,Both,Shorter,Satisfied
+433,None,Story telling,unknown Podcasters,Shorter,Ok
+434,Lifestyle and Health,Story telling,Well known individuals,Both,Ok
+435,Comedy,None,None,Shorter,Ok
+436,Sports,None,None,None,Ok
+437,Sports,Educational,Both,Shorter,Satisfied
+438,Comedy,Story telling,Well known individuals,Shorter,Ok
+439,Comedy,Educational,Both,Longer,Satisfied
+440,None,None,None,Shorter,Ok
+441,None,None,None,None,Ok
+442,Comedy,Story telling,Both,Shorter,Satisfied
+443,None,None,None,None,Ok
+444,Lifestyle and Health,Educational,Both,Shorter,Ok
+445,Lifestyle and Health,Conversational,Well known individuals,Both,Satisfied
+446,None,None,None,None,Ok
+447,Food and cooking,Conversational,Both,Shorter,Ok
+448,Lifestyle and Health,Interview,Well known individuals,Shorter,Satisfied
+449,None,None,None,None,Ok
+450,None,None,Well known individuals,Shorter,Dissatisfied
+451,Comedy,Conversational,Well known individuals,Shorter,Satisfied
+452,None,None,None,None,Ok
+453,Lifestyle and Health,Story telling,Well known individuals,Shorter,Satisfied
+454,Self help,Story telling,Both,Shorter,Satisfied
+455,None,Conversational,Well known individuals,None,Ok
+456,Comedy,Story telling,Both,Shorter,Satisfied
+457,Lifestyle and Health,Educational,unknown Podcasters,Shorter,Satisfied
+458,Lifestyle and Health,Interview,Both,Shorter,Ok
+459,Lifestyle and Health,Educational,Both,Both,Ok
+460,Comedy,Conversational,None,Shorter,Ok
+461,None,None,None,None,Very Satisfied
+462,None,Conversational,None,Shorter,Ok
+463,Lifestyle and Health,Story telling,Both,Both,Satisfied
+464,Health and Fitness,Educational,Both,Shorter,Satisfied
+465,Health and Fitness,Story telling,unknown Podcasters,Both,Dissatisfied
+466,Health and Fitness,Interview,Well known individuals,Both,Ok
+467,Comedy,Educational,Both,Longer,Satisfied
+468,Sports,Conversational,unknown Podcasters,Longer,Satisfied
+469,Lifestyle and Health,Story telling,Both,Longer,Satisfied
+470,Health and Fitness,Interview,Both,Longer,Very Satisfied
+471,Health and Fitness,Interview,Both,Longer,Ok
+472,Sports,Interview,Well known individuals,Longer,Ok
+473,Health and Fitness,Story telling,unknown Podcasters,Longer,Ok
+474,Health and Fitness,Conversational,Both,Both,Dissatisfied
+475,Sports,Interview,Both,Longer,Satisfied
+476,Lifestyle and Health,Story telling,Both,Longer,Very Satisfied
+477,Sports,Conversational,Both,Both,Satisfied
+478,Sports,Story telling,unknown Podcasters,Both,Satisfied
+479,Lifestyle and Health,Interview,Well known individuals,Both,Ok
+480,Sports,None,unknown Podcasters,Both,Ok
+481,Lifestyle and Health,Interview,Both,Both,Ok
+482,Health and Fitness,Story telling,unknown Podcasters,Both,Ok
+483,Sports,Conversational,Both,Both,Ok
+484,Sports,Story telling,Well known individuals,Longer,Ok
+485,Health and Fitness,Story telling,unknown Podcasters,Both,Ok
+486,Sports,Story telling,unknown Podcasters,Both,Satisfied
+487,Health and Fitness,Story telling,unknown Podcasters,Longer,Ok
+488,Comedy,Interview,unknown Podcasters,Both,Ok
+489,Sports,Story telling,unknown Podcasters,Longer,Very Satisfied
+490,Comedy,Story telling,Both,Longer,Ok
+491,Lifestyle and Health,Story telling,unknown Podcasters,Both,Dissatisfied
+492,Sports,Story telling,Both,Both,Ok
+493,Sports,Conversational,Well known individuals,Both,Satisfied
+494,Sports,Interview,Both,Both,Very Satisfied
+495,Sports,Story telling,unknown Podcasters,Both,Ok
+496,Comedy,Story telling,unknown Podcasters,Longer,Satisfied
+497,Lifestyle and Health,Interview,Well known individuals,Longer,Ok
+498,Sports,Conversational,Both,Both,Satisfied
+499,Health and Fitness,Story telling,Both,Shorter,Satisfied
+500,Lifestyle and Health,Conversational,Both,Longer,Satisfied
+501,Sports,Story telling,Both,Longer,Satisfied
+502,Sports,Interview,Well known individuals,Both,Very Dissatisfied
+503,Health and Fitness,Interview,unknown Podcasters,Both,Ok
+504,Lifestyle and Health,Story telling,unknown Podcasters,Longer,Satisfied
+505,Health and Fitness,Story telling,Well known individuals,Longer,Very Satisfied
+506,Health and Fitness,Story telling,Both,Longer,Satisfied
+507,Lifestyle and Health,Interview,unknown Podcasters,Both,Satisfied
+508,Health and Fitness,Conversational,unknown Podcasters,Both,Ok
+509,Sports,None,Well known individuals,Both,Ok
+510,Lifestyle and Health,Educational,Well known individuals,Shorter,Ok
+511,Comedy,Story telling,Both,Longer,Satisfied
+512,Educational ,Educational,Both,Shorter,Satisfied
+513,Stories ,Story telling,Both,Both,Satisfied
+514,None,None,None,None,Ok
+515,None,Conversational,Both,Shorter,Satisfied
+516,Lifestyle and Health,Conversational,Both,Shorter,Ok
+517,Comedy,Story telling,Both,Shorter,Ok
+518,None,Story telling,Both,Shorter,Ok
+519,Comedy,Conversational,Both,Longer,Satisfied
+520,None,None,None,None,Ok

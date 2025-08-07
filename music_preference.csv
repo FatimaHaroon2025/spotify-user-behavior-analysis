@@ -1,0 +1,521 @@
+﻿UserID,preferred_listening_content,fav_music_genre,music_time_slot,music_Influencial_mood,music_expl_method,music_recc_rating
+1,Podcast,Melody,Night,Sadness or melancholy,Playlists,3
+2,Podcast,Rap,Afternoon,Social gatherings or parties,Playlists,2
+3,Podcast,Pop,Night,Relaxation and stress relief,Playlists,4
+4,Music,Melody,Night,"Relaxation and stress relief, Social gatherings or parties","recommendations, Playlists",4
+5,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",4
+6,Music,Pop,Night,Uplifting and motivational,Others,3
+7,Music,Melody,Morning,Relaxation and stress relief,recommendations,3
+8,Music,Melody,Night,Social gatherings or parties,recommendations,5
+9,Music,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational","Playlists, Radio",4
+10,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+11,Music,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational",Playlists,3
+12,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",3
+13,Music,Melody,Morning,Relaxation and stress relief,Playlists,3
+14,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Others",1
+15,Music,Pop,Morning,Relaxation and stress relief,"recommendations, Playlists",5
+16,Music,Pop,Afternoon,"Relaxation and stress relief, Uplifting and motivational",Others,2
+17,Music,Melody,Afternoon,Relaxation and stress relief,"Playlists, Radio",1
+18,Music,Melody,Night,Social gatherings or parties,recommendations,4
+19,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+20,Music,Melody,Night,Sadness or melancholy,recommendations,4
+21,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",4
+22,Music,"Classical & melody, dance",Morning,Relaxation and stress relief,recommendations,5
+23,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+24,Music,classical,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Radio",1
+25,Music,Rock,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Radio",3
+26,Music,Pop,Night,Relaxation and stress relief,Others,4
+27,Podcast,Rap,Morning,Relaxation and stress relief,recommendations,4
+28,Music,Old songs,Night,Relaxation and stress relief,recommendations,1
+29,Music,Pop,Night,Relaxation and stress relief,recommendations,4
+30,Podcast,Melody,Night,"Relaxation and stress relief, Uplifting and motivational",recommendations,3
+31,Music,Melody,Morning,Relaxation and stress relief,Playlists,4
+32,Music,Pop,Night,Relaxation and stress relief,Playlists,5
+33,Music,Pop,Night,Uplifting and motivational,"recommendations, Playlists",3
+34,Music,Pop,Night,Relaxation and stress relief,recommendations,3
+35,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Playlists,4
+36,Music,Rap,Night,Uplifting and motivational,Others,1
+37,Music,Pop,Morning,Uplifting and motivational,"recommendations, Playlists, Radio",3
+38,Music,Melody,Night,"Relaxation and stress relief, Social gatherings or parties","recommendations, Playlists",3
+39,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+40,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational",Playlists,3
+41,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists, Others",4
+42,Music,Pop,Night,Relaxation and stress relief,Playlists,3
+43,Music,Pop,Night,Uplifting and motivational,"recommendations, Playlists",4
+44,Music,classical,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties","recommendations, Others",5
+45,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",5
+46,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+47,Podcast,classical,Afternoon,Sadness or melancholy,Others,3
+48,Podcast,Melody,Morning,Sadness or melancholy,"recommendations, Playlists",4
+49,Music,Melody,Morning,Relaxation and stress relief,"recommendations, Playlists",3
+50,Music,Electronic/Dance,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy",recommendations,4
+51,Music,Melody,Night,Relaxation and stress relief,"Playlists, Radio",3
+52,Music,Pop,Night,Relaxation and stress relief,Others,4
+53,Music,Rap,Night,"Relaxation and stress relief, Sadness or melancholy",Others,4
+54,Podcast,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",4
+55,Music,Pop,Night,"Relaxation and stress relief, Social gatherings or parties","recommendations, Radio",3
+56,Music,All,Morning,"Relaxation and stress relief, Uplifting and motivational",Playlists,5
+57,Music,classical,Afternoon,Relaxation and stress relief,Playlists,3
+58,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+59,Music,Pop,Morning,Relaxation and stress relief,"recommendations, Playlists",4
+60,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",5
+61,Music,classical,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy",recommendations,4
+62,Music,Pop,Night,Uplifting and motivational,Others,3
+63,Music,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties",Others,3
+64,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+65,Music,Rap,Afternoon,Relaxation and stress relief,recommendations,3
+66,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Others",3
+67,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties","recommendations, Playlists",5
+68,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",4
+69,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Playlists,4
+70,Music,Melody,Afternoon,Relaxation and stress relief,recommendations,5
+71,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+72,Music,Electronic/Dance,Afternoon,Uplifting and motivational,Playlists,3
+73,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",5
+74,Music,Melody,Morning,Social gatherings or parties,Others,2
+75,Podcast,Melody,Afternoon,Uplifting and motivational,Radio,2
+76,Podcast,Rap,Afternoon,"Uplifting and motivational, Sadness or melancholy",Others,4
+77,Podcast,Rap,Night,Sadness or melancholy,recommendations,2
+78,Podcast,Pop,Afternoon,Social gatherings or parties,Radio,5
+79,Podcast,Melody,Afternoon,Sadness or melancholy,Radio,3
+80,Podcast,classical,Afternoon,Uplifting and motivational,Radio,3
+81,Music,Melody,Afternoon,Relaxation and stress relief,Others,4
+82,Podcast,Rap,Morning,Relaxation and stress relief,Radio,3
+83,Podcast,classical,Night,Relaxation and stress relief,recommendations,4
+84,Music,Melody,Morning,Uplifting and motivational,Radio,3
+85,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+86,Podcast,Rap,Morning,Sadness or melancholy,Playlists,3
+87,Podcast,Rap,Afternoon,Uplifting and motivational,Others,3
+88,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+89,Podcast,Electronic/Dance,Night,Relaxation and stress relief,Playlists,5
+90,Podcast,classical,Morning,Uplifting and motivational,recommendations,4
+91,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Others",5
+92,Music,classical,Night,Relaxation and stress relief,Playlists,3
+93,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+94,Music,Melody,Morning,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",4
+95,Music,Melody,Morning,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",3
+96,Music,Rap,Night,"Relaxation and stress relief, Uplifting and motivational",Playlists,3
+97,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+98,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy",recommendations,3
+99,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",5
+100,Music,Pop,Night,"Relaxation and stress relief, Social gatherings or parties",recommendations,3
+101,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Radio",5
+102,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+103,Music,Pop,Afternoon,Relaxation and stress relief,recommendations,4
+104,Music,classical,Night,Relaxation and stress relief,recommendations,4
+105,Music,Melody,Morning,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",3
+106,Music,Melody,Night,Sadness or melancholy,Playlists,4
+107,Music,Pop,Morning,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy",recommendations,4
+108,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational",Others,4
+109,Music,Pop,Night,Relaxation and stress relief,recommendations,3
+110,Music,Pop,Night,Relaxation and stress relief,"recommendations, Playlists",5
+111,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+112,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",4
+113,Music,Melody,Night,Relaxation and stress relief,recommendations,5
+114,Music,Kpop,Night,Relaxation and stress relief,"recommendations, Playlists",5
+115,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational",recommendations,4
+116,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational",Playlists,4
+117,Music,classical,Night,Relaxation and stress relief,recommendations,1
+118,Music,All,Night,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties","recommendations, Playlists, Radio",2
+119,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+120,Music,Melody,Morning,"Relaxation and stress relief, Uplifting and motivational",Playlists,1
+121,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",5
+122,Music,Pop,Night,"Relaxation and stress relief, Sadness or melancholy, Social gatherings or parties",Others,3
+123,Music,Pop,Night,Uplifting and motivational,"recommendations, Playlists",4
+124,Podcast,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",4
+125,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",4
+126,Podcast,Melody,Morning,Relaxation and stress relief,recommendations,3
+127,Music,Melody,Morning,Relaxation and stress relief,recommendations,4
+128,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Others",4
+129,Music,Pop,Night,Relaxation and stress relief,recommendations,4
+130,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists, Others",3
+131,Music,Electronic/Dance,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Others",4
+132,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational",recommendations,3
+133,Music,Rap,Night,"Relaxation and stress relief, Uplifting and motivational",recommendations,4
+134,Music,Melody,Morning,Relaxation and stress relief,"recommendations, Others",3
+135,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists, Radio",5
+136,Podcast,Rap,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",5
+137,Music,Melody,Night,Uplifting and motivational,Playlists,4
+138,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+139,Music,Rock,Night,Relaxation and stress relief,Playlists,3
+140,Music,Pop,Night,Relaxation and stress relief,recommendations,4
+141,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+142,Podcast,classical,Night,Relaxation and stress relief,recommendations,4
+143,Podcast,Melody,Night,Relaxation and stress relief,"Radio, Others",4
+144,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy, Social gatherings or parties","Radio, Others",3
+145,Music,Pop,Night,Relaxation and stress relief,recommendations,3
+146,Music,Pop,Night,Relaxation and stress relief,recommendations,5
+147,Music,Melody,Afternoon,Relaxation and stress relief,recommendations,3
+148,Music,Melody,Afternoon,Relaxation and stress relief,"recommendations, Playlists",5
+149,Music,Electronic/Dance,Night,Relaxation and stress relief,Others,4
+150,Music,Pop,Night,Relaxation and stress relief,Playlists,5
+151,Music,classical,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",4
+152,Music,Melody,Night,Uplifting and motivational,Radio,3
+153,Music,Melody,Morning,Relaxation and stress relief,"recommendations, Playlists",5
+154,Music,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational",recommendations,4
+155,Podcast,Pop,Night,Uplifting and motivational,recommendations,3
+156,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+157,Music,Electronic/Dance,Night,Relaxation and stress relief,"recommendations, Playlists",4
+158,Music,classical,Night,Relaxation and stress relief,recommendations,5
+159,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",4
+160,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+161,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","Radio, Others",4
+162,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",4
+163,Music,Pop,Morning,Uplifting and motivational,"recommendations, Playlists",4
+164,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+165,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy, Social gatherings or parties",Playlists,5
+166,Podcast,classical,Morning,Sadness or melancholy,Radio,3
+167,Podcast,Rap,Afternoon,"Sadness or melancholy, Social gatherings or parties","Playlists, Radio",3
+168,Podcast,classical,Afternoon,Uplifting and motivational,Radio,2
+169,Podcast,Rap,Morning,Uplifting and motivational,Radio,2
+170,Podcast,classical,Afternoon,Sadness or melancholy,recommendations,3
+171,Podcast,classical,Morning,Uplifting and motivational,"Radio, Others",2
+172,Podcast,classical,Morning,Uplifting and motivational,Radio,2
+173,Podcast,classical,Afternoon,Sadness or melancholy,"Playlists, Others",4
+174,Podcast,classical,Morning,Uplifting and motivational,"Playlists, Radio",2
+175,Podcast,classical,Morning,Uplifting and motivational,Radio,2
+176,Podcast,Melody,Morning,Sadness or melancholy,Radio,3
+177,Podcast,Rap,Morning,Relaxation and stress relief,"Playlists, Radio",3
+178,Podcast,classical,Afternoon,Uplifting and motivational,"Playlists, Others",2
+179,Music,classical,Afternoon,"Uplifting and motivational, Sadness or melancholy","Playlists, Radio",2
+180,Podcast,classical,Afternoon,Relaxation and stress relief,"Radio, Others",3
+181,Music,classical,Afternoon,Uplifting and motivational,Radio,2
+182,Music,classical,Morning,Uplifting and motivational,Playlists,3
+183,Podcast,classical,Morning,"Uplifting and motivational, Sadness or melancholy",Others,4
+184,Music,Electronic/Dance,Morning,Uplifting and motivational,"Playlists, Radio, Others",2
+185,Podcast,Rap,Morning,Uplifting and motivational,Playlists,2
+186,Podcast,classical,Morning,Social gatherings or parties,recommendations,2
+187,Music,Melody,Night,Social gatherings or parties,Others,2
+188,Music,Melody,Night,Relaxation and stress relief,Playlists,2
+189,Music,Melody,Night,Uplifting and motivational,Playlists,4
+190,Music,Melody,Night,Relaxation and stress relief,"Playlists, Radio",4
+191,Music,trending songs random,Night,Relaxation and stress relief,recommendations,3
+192,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+193,Music,Melody,Morning,Relaxation and stress relief,Playlists,5
+194,Music,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties","recommendations, Playlists",5
+195,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+196,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+197,Music,Electronic/Dance,Night,Relaxation and stress relief,Playlists,5
+198,Music,Melody,Morning,Relaxation and stress relief,Playlists,4
+199,Music,Pop,Night,Uplifting and motivational,"Playlists, Radio",4
+200,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+201,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",1
+202,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",3
+203,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Others",4
+204,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",5
+205,Music,classical,Morning,Relaxation and stress relief,"recommendations, Playlists",4
+206,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",3
+207,Music,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists",4
+208,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+209,Music,Melody,Night,"Relaxation and stress relief, Social gatherings or parties","recommendations, Playlists",5
+210,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+211,Music,classical,Night,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties","recommendations, Playlists, Others",4
+212,Music,classical,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",4
+213,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+214,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+215,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Playlists,5
+216,Music,classical,Night,Relaxation and stress relief,Playlists,5
+217,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+218,Music,Melody,Morning,Relaxation and stress relief,Others,4
+219,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+220,Music,Pop,Night,Relaxation and stress relief,"recommendations, Radio",4
+221,Music,Rock,Night,Relaxation and stress relief,recommendations,2
+222,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational",recommendations,5
+223,Music,Melody,Night,Relaxation and stress relief,Others,2
+224,Podcast,Melody,Afternoon,Relaxation and stress relief,recommendations,5
+225,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+226,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",5
+227,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+228,Music,Rap,Afternoon,"Relaxation and stress relief, Uplifting and motivational",Others,4
+229,Music,Melody,Morning,Relaxation and stress relief,Others,3
+230,Music,Pop,Night,Relaxation and stress relief,recommendations,4
+231,Music,Melody,Morning,Relaxation and stress relief,recommendations,4
+232,Music,Melody,Morning,"Relaxation and stress relief, Sadness or melancholy",Playlists,4
+233,Music,Pop,Night,"Relaxation and stress relief, Sadness or melancholy",Playlists,5
+234,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",4
+235,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+236,Music,classical,Night,Uplifting and motivational,recommendations,4
+237,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",4
+238,Music,Melody,Night,Sadness or melancholy,Playlists,2
+239,Music,All,Night,Uplifting and motivational,"recommendations, Playlists",5
+240,Music,Melody,Afternoon,Relaxation and stress relief,Playlists,5
+241,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational",Others,5
+242,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+243,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+244,Music,Pop,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",5
+245,Music,classical,Night,Social gatherings or parties,Playlists,3
+246,Music,classical,Night,Social gatherings or parties,"recommendations, Others",3
+247,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+248,Music,Melody,Night,Relaxation and stress relief,Playlists,5
+249,Music,Pop,Night,Relaxation and stress relief,recommendations,5
+250,Music,Melody,Afternoon,Relaxation and stress relief,"recommendations, Playlists, Others",3
+251,Music,Melody,Morning,Relaxation and stress relief,recommendations,3
+252,Music,Melody,Morning,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",4
+253,Podcast,classical,Night,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties","recommendations, Playlists, Others",3
+254,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","Playlists, Radio",3
+255,Music,All,Night,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties","recommendations, Others",5
+256,Music,Pop,Morning,"Uplifting and motivational, Sadness or melancholy",recommendations,3
+257,Music,Melody,Morning,Relaxation and stress relief,Playlists,4
+258,Music,Melody,Night,"Relaxation and stress relief, Social gatherings or parties","Playlists, Others",4
+259,Music,Rap,Morning,Relaxation and stress relief,recommendations,4
+260,Music,Pop,Morning,Relaxation and stress relief,Playlists,3
+261,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists, Others",3
+262,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists",2
+263,Music,Electronic/Dance,Night,"Relaxation and stress relief, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",5
+264,Music,Pop,Night,Relaxation and stress relief,Playlists,5
+265,Music,Kpop,Night,Uplifting and motivational,Others,5
+266,Music,Melody,Night,Relaxation and stress relief,recommendations,5
+267,Music,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties",Others,3
+268,Music,Melody,Afternoon,Relaxation and stress relief,"recommendations, Playlists",3
+269,Music,Melody,Morning,Relaxation and stress relief,recommendations,3
+270,Music,Pop,Afternoon,Social gatherings or parties,recommendations,4
+271,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+272,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Others,3
+273,Podcast,classical,Morning,Uplifting and motivational,Playlists,1
+274,Podcast,classical,Afternoon,Sadness or melancholy,Radio,3
+275,Podcast,classical,Afternoon,Sadness or melancholy,Radio,3
+276,Podcast,Rap,Afternoon,Sadness or melancholy,Radio,3
+277,Podcast,classical,Afternoon,Sadness or melancholy,Playlists,2
+278,Music,Rap,Morning,Uplifting and motivational,Radio,3
+279,Podcast,classical,Morning,Uplifting and motivational,Radio,3
+280,Music,Melody,Night,Relaxation and stress relief,Others,5
+281,Podcast,Rap,Morning,Sadness or melancholy,Playlists,4
+282,Podcast,classical,Afternoon,Sadness or melancholy,Radio,2
+283,Music,classical,Afternoon,Sadness or melancholy,"Playlists, Others",2
+284,Podcast,Rap,Morning,Uplifting and motivational,"Playlists, Radio, Others",2
+285,Podcast,Pop,Afternoon,"Uplifting and motivational, Sadness or melancholy","Playlists, Radio",3
+286,Podcast,classical,Afternoon,Uplifting and motivational,"Playlists, Radio, Others",3
+287,Podcast,classical,Morning,"Uplifting and motivational, Sadness or melancholy","Playlists, Others",2
+288,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","Playlists, Others",3
+289,Podcast,classical,Afternoon,"Uplifting and motivational, Sadness or melancholy","Playlists, Radio",3
+290,Music,classical,Morning,"Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Radio",3
+291,Podcast,Rap,Afternoon,"Relaxation and stress relief, Sadness or melancholy","recommendations, Radio, Others",2
+292,Podcast,classical,Afternoon,Social gatherings or parties,Radio,3
+293,Music,classical,Afternoon,Sadness or melancholy,"Playlists, Radio",3
+294,Music,classical,Morning,Uplifting and motivational,Radio,3
+295,Podcast,Pop,Morning,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists, Radio",2
+296,Podcast,Melody,Afternoon,Uplifting and motivational,Playlists,2
+297,Podcast,classical,Afternoon,Sadness or melancholy,Playlists,2
+298,Music,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy",Playlists,3
+299,Music,classical,Night,Sadness or melancholy,Radio,3
+300,Podcast,Rap,Afternoon,"Relaxation and stress relief, Sadness or melancholy",Radio,3
+301,Music,Melody,Night,Relaxation and stress relief,Others,4
+302,Podcast,Rap,Afternoon,Uplifting and motivational,Others,3
+303,Podcast,Rap,Afternoon,"Uplifting and motivational, Sadness or melancholy",Playlists,3
+304,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations,Others, Social media",3
+305,Music,Rap,Morning,Uplifting and motivational,Radio,2
+306,Music,classical,Night,Sadness or melancholy,Others,3
+307,Podcast,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","Radio, Others",3
+308,Podcast,classical,Afternoon,"Relaxation and stress relief, Uplifting and motivational",recommendations,2
+309,Podcast,Rap,Afternoon,Uplifting and motivational,Radio,2
+310,Podcast,classical,Afternoon,Sadness or melancholy,"recommendations, Radio, Others",2
+311,Podcast,Rap,Afternoon,Uplifting and motivational,"recommendations, Playlists, Radio",4
+312,Podcast,Melody,Morning,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists, Radio",3
+313,Music,classical,Afternoon,"Uplifting and motivational, Sadness or melancholy",Radio,2
+314,Podcast,Melody,Morning,"Uplifting and motivational, Social gatherings or parties","Playlists, Others",3
+315,Music,classical,Afternoon,Uplifting and motivational,Radio,2
+316,Podcast,classical,Afternoon,"Uplifting and motivational, Sadness or melancholy","Playlists, Radio",3
+317,Music,Melody,Afternoon,Sadness or melancholy,Others,2
+318,Podcast,Melody,Afternoon,Sadness or melancholy,Others,3
+319,Music,Rap,Afternoon,Sadness or melancholy,Radio,3
+320,Podcast,classical,Morning,Sadness or melancholy,Playlists,3
+321,Music,classical,Afternoon,Sadness or melancholy,Others,3
+322,Music,Pop,Night,"Relaxation and stress relief, Social gatherings or parties","Others, Social media",2
+323,Music,Pop,Night,Relaxation and stress relief,recommendations,4
+324,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy",recommendations,4
+325,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties",Playlists,3
+326,Music,classical,Morning,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",3
+327,Music,classical,Night,Sadness or melancholy,Others,3
+328,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+329,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists",5
+330,Music,Pop,Night,Relaxation and stress relief,"recommendations, Playlists",3
+331,Music,Melody,Morning,Relaxation and stress relief,recommendations,4
+332,Music,Pop,Morning,Uplifting and motivational,Others,3
+333,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Others",1
+334,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy",Others,4
+335,Music,Pop,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy",recommendations,4
+336,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+337,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",4
+338,Music,Rap,Night,Uplifting and motivational,"Playlists, Others",4
+339,Music,classical,Night,Relaxation and stress relief,recommendations,4
+340,Music,Melody,Night,Relaxation and stress relief,Radio,3
+341,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy",Others,3
+342,Music,Electronic/Dance,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Playlists,3
+343,Music,Melody,Afternoon,Relaxation and stress relief,"recommendations, Playlists, Radio",5
+344,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",recommendations,5
+345,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",4
+346,Music,Pop,Night,Relaxation and stress relief,Others,4
+347,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+348,Music,Melody,Morning,Relaxation and stress relief,"recommendations, Playlists",4
+349,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Radio",4
+350,Music,Pop,Night,Relaxation and stress relief,Playlists,5
+351,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+352,Podcast,Melody,Night,Relaxation and stress relief,recommendations,3
+353,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational",Radio,1
+354,Music,classical,Night,Relaxation and stress relief,"recommendations, Playlists, Radio, Others",3
+355,Music,Melody,Night,Social gatherings or parties,"Others, Friends",4
+356,Podcast,Melody,Morning,Relaxation and stress relief,"recommendations, Others",5
+357,Music,Melody,Afternoon,Relaxation and stress relief,recommendations,5
+358,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Others",3
+359,Music,Melody,Night,"Relaxation and stress relief, Social gatherings or parties",Playlists,4
+360,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",4
+361,Music,Electronic/Dance,Morning,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Others, Social media",3
+362,Music,Melody,Night,Sadness or melancholy,recommendations,3
+363,Music,classical,Night,Relaxation and stress relief,"recommendations, Playlists",4
+364,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",4
+365,Music,Pop,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties","recommendations, Playlists",5
+366,Music,Pop,Night,"Relaxation and stress relief, Social gatherings or parties","recommendations, Playlists",5
+367,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+368,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists, Radio",3
+369,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+370,Music,Kpop,Night,"Relaxation and stress relief, Sadness or melancholy",Playlists,3
+371,Music,All,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Radio",4
+372,Music,Pop,Morning,Relaxation and stress relief,Playlists,4
+373,Music,Pop,Afternoon,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists",3
+374,Music,Melody,Night,"Relaxation and stress relief, Social gatherings or parties","recommendations, Playlists",3
+375,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Radio",4
+376,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","Playlists, Others",3
+377,Music,Melody,Afternoon,"Relaxation and stress relief, Uplifting and motivational",recommendations,3
+378,Music,Melody,Night,Uplifting and motivational,Others,4
+379,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists",3
+380,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Radio",5
+381,Music,Melody,Night,Relaxation and stress relief,recommendations,5
+382,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+383,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Playlists,3
+384,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational",Others,4
+385,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Playlists,5
+386,Music,Melody,Afternoon,Relaxation and stress relief,Playlists,3
+387,Music,Rap,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","Playlists, Radio, Others",5
+388,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+389,Music,Melody,Night,Relaxation and stress relief,Others,1
+390,Music,Melody,Night,Uplifting and motivational,Playlists,4
+391,Music,Melody,Morning,Uplifting and motivational,"recommendations, Playlists",3
+392,Music,Pop,Night,Relaxation and stress relief,recommendations,1
+393,Music,Electronic/Dance,Night,Social gatherings or parties,Others,2
+394,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Others",4
+395,Music,Melody,Night,Relaxation and stress relief,Others,4
+396,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists, Others",4
+397,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists, Others",3
+398,Music,Melody,Night,Relaxation and stress relief,recommendations,5
+399,Music,Melody,Night,Sadness or melancholy,Others,4
+400,Music,All,Night,"Uplifting and motivational, Social gatherings or parties","recommendations, Playlists",4
+401,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",5
+402,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy",recommendations,3
+403,Music,Melody,Afternoon,Relaxation and stress relief,recommendations,3
+404,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists, Others",4
+405,Music,Melody,Afternoon,Relaxation and stress relief,Playlists,3
+406,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",recommendations,3
+407,Podcast,classical,Afternoon,Uplifting and motivational,"recommendations, Playlists",4
+408,Music,Melody,Afternoon,Relaxation and stress relief,Radio,3
+409,Music,Electronic/Dance,Night,Relaxation and stress relief,"recommendations, Playlists",4
+410,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists",4
+411,Music,Melody,Night,Sadness or melancholy,recommendations,3
+412,Music,Rap,Morning,Relaxation and stress relief,recommendations,5
+413,Music,Rap,Night,Social gatherings or parties,recommendations,4
+414,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+415,Music,Melody,Afternoon,Uplifting and motivational,Playlists,5
+416,Music,Melody,Night,Relaxation and stress relief,Radio,5
+417,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy",recommendations,3
+418,Music,Melody,Morning,Relaxation and stress relief,"recommendations, Playlists",4
+419,Music,Electronic/Dance,Night,Relaxation and stress relief,recommendations,4
+420,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",4
+421,Music,Melody,Night,Sadness or melancholy,recommendations,3
+422,Music,Melody,Night,Relaxation and stress relief,recommendations,1
+423,Music,Melody,Afternoon,Relaxation and stress relief,"recommendations, Playlists",3
+424,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+425,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties","recommendations, Playlists, Radio, Others",5
+426,Music,Pop,Night,Relaxation and stress relief,Playlists,4
+427,Music,Pop,Night,Sadness or melancholy,Others,4
+428,Music,Melody,Night,Relaxation and stress relief,recommendations,5
+429,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",5
+430,Podcast,Melody,Night,Relaxation and stress relief,"recommendations, Playlists, Others",4
+431,Music,Melody,Night,Sadness or melancholy,"Others, Search",4
+432,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists, Others",5
+433,Music,Melody,Morning,Relaxation and stress relief,Playlists,3
+434,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties",recommendations,4
+435,Music,Pop,Night,"Relaxation and stress relief, Social gatherings or parties",recommendations,3
+436,Music,Melody,Night,Relaxation and stress relief,"recommendations, Others",3
+437,Music,Melody,Night,Relaxation and stress relief,recommendations,3
+438,Podcast,Melody,Night,Relaxation and stress relief,recommendations,3
+439,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational",Playlists,2
+440,Music,Melody,Morning,Relaxation and stress relief,"recommendations, Playlists",3
+441,Music,Melody,Afternoon,"Relaxation and stress relief, Social gatherings or parties",recommendations,4
+442,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Social gatherings or parties",recommendations,4
+443,Music,Pop,Morning,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Others,3
+444,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy","recommendations, Playlists, Others",4
+445,Music,Pop,Night,"Relaxation and stress relief, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",4
+446,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy",recommendations,4
+447,Music,Melody,Night,"Relaxation and stress relief, Social gatherings or parties",Playlists,4
+448,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+449,Music,Melody,Night,Relaxation and stress relief,Playlists,3
+450,Music,Rock,Morning,"Relaxation and stress relief, Uplifting and motivational",Playlists,3
+451,Music,Pop,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",4
+452,Music,Melody,Afternoon,Relaxation and stress relief,Others,3
+453,Music,Electronic/Dance,Night,"Relaxation and stress relief, Uplifting and motivational",recommendations,5
+454,Music,Melody,Night,Relaxation and stress relief,"recommendations, Others",5
+455,Music,"Classical & melody, dance",Night,Relaxation and stress relief,Others,3
+456,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",5
+457,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+458,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",4
+459,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Playlists",4
+460,Music,classical,Night,Relaxation and stress relief,Playlists,4
+461,Music,classical,Night,"Relaxation and stress relief, Sadness or melancholy",Others,4
+462,Music,Melody,Night,Relaxation and stress relief,Playlists,4
+463,Music,Pop,Night,"Relaxation and stress relief, Sadness or melancholy",recommendations,4
+464,Music,Melody,Morning,Relaxation and stress relief,recommendations,3
+465,Podcast,Rap,Night,Sadness or melancholy,Others,2
+466,Music,classical,Morning,Relaxation and stress relief,Playlists,2
+467,Podcast,Rap,Afternoon,Sadness or melancholy,Playlists,2
+468,Music,Rap,Afternoon,Sadness or melancholy,Radio,2
+469,Podcast,Rap,Afternoon,Uplifting and motivational,Radio,4
+470,Podcast,Rap,Afternoon,Sadness or melancholy,Radio,2
+471,Podcast,Rap,Afternoon,Sadness or melancholy,Radio,2
+472,Music,classical,Afternoon,Sadness or melancholy,Radio,3
+473,Podcast,Rap,Morning,Uplifting and motivational,Radio,2
+474,Music,Rap,Afternoon,Sadness or melancholy,Others,3
+475,Podcast,Rap,Afternoon,Sadness or melancholy,"Playlists, Radio",3
+476,Music,Rap,Night,Uplifting and motivational,Playlists,3
+477,Music,Electronic/Dance,Afternoon,Sadness or melancholy,Radio,3
+478,Podcast,Rap,Afternoon,Sadness or melancholy,Radio,3
+479,Podcast,Melody,Morning,Uplifting and motivational,Radio,4
+480,Music,classical,Afternoon,Uplifting and motivational,Others,2
+481,Podcast,classical,Morning,Uplifting and motivational,"Playlists, Radio, Others",3
+482,Podcast,classical,Afternoon,Uplifting and motivational,Radio,3
+483,Podcast,Rap,Afternoon,Sadness or melancholy,Playlists,3
+484,Podcast,classical,Afternoon,Sadness or melancholy,"Radio, Others",3
+485,Music,Rap,Afternoon,"Relaxation and stress relief, Sadness or melancholy","recommendations, Radio, Others",3
+486,Podcast,classical,Night,"Uplifting and motivational, Sadness or melancholy",Radio,3
+487,Music,Rap,Afternoon,"Uplifting and motivational, Social gatherings or parties","Playlists, Radio, Others",2
+488,Podcast,Melody,Night,Sadness or melancholy,Radio,3
+489,Podcast,Melody,Afternoon,Uplifting and motivational,Radio,3
+490,Music,Melody,Afternoon,Relaxation and stress relief,"Playlists, Radio",2
+491,Podcast,classical,Afternoon,"Relaxation and stress relief, Sadness or melancholy","recommendations, Radio, Others",4
+492,Music,Melody,Afternoon,Sadness or melancholy,Others,3
+493,Music,Rap,Morning,Social gatherings or parties,Radio,3
+494,Podcast,classical,Afternoon,"Uplifting and motivational, Social gatherings or parties",Playlists,4
+495,Podcast,classical,Afternoon,Uplifting and motivational,Playlists,4
+496,Podcast,Rap,Afternoon,Sadness or melancholy,Playlists,4
+497,Podcast,classical,Afternoon,Uplifting and motivational,recommendations,3
+498,Podcast,Rap,Afternoon,Sadness or melancholy,Radio,4
+499,Podcast,classical,Afternoon,Sadness or melancholy,Radio,3
+500,Music,Rap,Afternoon,Social gatherings or parties,Playlists,3
+501,Podcast,Rap,Afternoon,Uplifting and motivational,"recommendations, Playlists, Others",4
+502,Podcast,classical,Afternoon,Relaxation and stress relief,Radio,3
+503,Music,Pop,Afternoon,Sadness or melancholy,Others,3
+504,Music,classical,Afternoon,Uplifting and motivational,Radio,3
+505,Podcast,classical,Afternoon,Relaxation and stress relief,Playlists,3
+506,Podcast,classical,Morning,Uplifting and motivational,"recommendations, Radio",3
+507,Music,classical,Morning,Uplifting and motivational,Playlists,4
+508,Podcast,classical,Morning,Uplifting and motivational,"Playlists, Radio",3
+509,Podcast,Rap,Morning,Relaxation and stress relief,Playlists,2
+510,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Others",4
+511,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties","recommendations, Playlists",5
+512,Music,Melody,Night,Relaxation and stress relief,recommendations,4
+513,Music,Melody,Night,"Relaxation and stress relief, Sadness or melancholy","recommendations, Others",4
+514,Music,Kpop,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Playlists, Others",4
+515,Music,Melody,Night,Relaxation and stress relief,"recommendations, Playlists",4
+516,Music,Pop,Morning,"Uplifting and motivational, Sadness or melancholy",recommendations,5
+517,Music,Pop,Night,"Relaxation and stress relief, Uplifting and motivational, Sadness or melancholy, Social gatherings or parties",Others,2
+518,Music,Pop,Night,Relaxation and stress relief,recommendations,3
+519,Music,Melody,Night,"Relaxation and stress relief, Uplifting and motivational","recommendations, Others",2
+520,Music,Pop,Night,"Relaxation and stress relief, Sadness or melancholy","Playlists, Radio",3

@@ -1,0 +1,521 @@
+﻿UserID,music_lis_frequency,pod_lis_frequency
+1,leisure time,Daily
+2,Workout session,Several times a week
+3,"Study Hours, While Traveling",Once a week
+4,"Office hours, Workout session, leisure time",Never
+5,leisure time,Rarely
+6,Workout session,Never
+7,Office hours,Never
+8,leisure time,Several times a week
+9,"While Traveling, leisure time",Rarely
+10,"Office hours, While Traveling, Workout session",Never
+11,"While Traveling, leisure time",Several times a week
+12,"While Traveling, leisure time",Several times a week
+13,Office hours,Rarely
+14,"Office hours, While Traveling",Rarely
+15,Office hours,Rarely
+16,"Office hours, While Traveling, leisure time",Never
+17,"While Traveling, leisure time",Daily
+18,Social gatherings ,Never
+19,leisure time,Never
+20,"While Traveling, leisure time",Never
+21,"While Traveling, leisure time",Never
+22,Office hours,Never
+23,While Traveling,Once a week
+24,"While Traveling, Workout session, leisure time",Rarely
+25,Study Hours,Rarely
+26,"While Traveling, Workout session, leisure time",Never
+27,"Office hours, While Traveling, Workout session",Several times a week
+28,leisure time,Never
+29,"Office hours, While Traveling",Never
+30,"Study Hours, leisure time",Daily
+31,While Traveling,Rarely
+32,Office hours,Rarely
+33,Workout session,Never
+34,While Traveling,Rarely
+35,"While Traveling, leisure time",Rarely
+36,Workout session,Never
+37,"Office hours, While Traveling, leisure time",Several times a week
+38,"While Traveling, Workout session, leisure time",Rarely
+39,"While Traveling, leisure time",Rarely
+40,"Study Hours, leisure time",Rarely
+41,"While Traveling, leisure time",Rarely
+42,"While Traveling, Workout session",Rarely
+43,"Study Hours, Workout session, leisure time",Once a week
+44,"While Traveling, Workout session, leisure time",Daily
+45,"Office hours, While Traveling, ",Once a week
+46,"While Traveling, leisure time",Never
+47,"While Traveling, Workout session",Once a week
+48,"While Traveling, Workout session, leisure time",Once a week
+49,"While Traveling, leisure time",Once a week
+50,"While Traveling, Workout session, leisure time",Rarely
+51,"While Traveling, leisure time",Daily
+52,leisure time,Once a week
+53,Office hours,Never
+54,"While Traveling, Workout session, leisure time",Rarely
+55,"Office hours, While Traveling, leisure time",Rarely
+56,"Workout session, leisure time",Never
+57,"While Traveling, leisure time",Rarely
+58,While Traveling,Once a week
+59,"While Traveling, Workout session",Daily
+60,"While Traveling, Workout session, leisure time",Never
+61,"While Traveling, leisure time",Rarely
+62,leisure time,Never
+63,"While Traveling, leisure time",Rarely
+64,leisure time,Rarely
+65,"While Traveling, leisure time",Never
+66,leisure time,Never
+67,"While Traveling, Workout session, leisure time",Several times a week
+68,Office hours,Rarely
+69,"While Traveling, leisure time",Never
+70,leisure time,Never
+71,"Office hours, While Traveling, Workout session",Once a week
+72,While Traveling,Never
+73,leisure time,Rarely
+74,"Office hours, While Traveling, leisure time",Rarely
+75,While Traveling,Daily
+76,"While Traveling, Workout session, leisure time",Once a week
+77,Study Hours,Daily
+78,Workout session,Once a week
+79,While Traveling,Several times a week
+80,Study Hours,Rarely
+81,leisure time,Never
+82,Study Hours,Once a week
+83,leisure time,Daily
+84,While Traveling,Several times a week
+85,leisure time,Several times a week
+86,While Traveling,Several times a week
+87,Study Hours,Once a week
+88,"While Traveling, leisure time",Never
+89,Office hours,Several times a week
+90,While Traveling,Once a week
+91,"While Traveling, Workout session, leisure time, Night time, when cooking",Rarely
+92,Office hours,Never
+93,leisure time,Never
+94,"While Traveling, Workout session, leisure time",Rarely
+95,"While Traveling, leisure time",Rarely
+96,Office hours,Rarely
+97,leisure time,Never
+98,"While Traveling, Workout session, leisure time",Never
+99,"While Traveling, Workout session, leisure time",Rarely
+100,leisure time,Never
+101,"Office hours, While Traveling, Workout session, leisure time",Never
+102,While Traveling,Rarely
+103,Office hours,Rarely
+104,leisure time,Never
+105,"While Traveling, leisure time",Rarely
+106,leisure time,Never
+107,"Office hours, While Traveling",Never
+108,"Study Hours, While Traveling, Workout session, leisure time",Rarely
+109,leisure time,Rarely
+110,"While Traveling, leisure time",Rarely
+111,While Traveling,Several times a week
+112,While Traveling,Rarely
+113,While Traveling,Rarely
+114,"Office hours, While Traveling, Workout session",Once a week
+115,"While Traveling, leisure time",Never
+116,"While Traveling, Workout session, leisure time",Once a week
+117,leisure time,Never
+118,"Office hours, Study Hours, While Traveling, Workout session, leisure time",Rarely
+119,"While Traveling, leisure time",Several times a week
+120,leisure time,Rarely
+121,"Office hours, While Traveling, leisure time",Never
+122,"While Traveling, leisure time",Rarely
+123,"While Traveling, leisure time",Rarely
+124,"Workout session, leisure time",Several times a week
+125,"Office hours, leisure time",Never
+126,"While Traveling, leisure time",Once a week
+127,While Traveling,Rarely
+128,While Traveling,Never
+129,leisure time,Rarely
+130,"While Traveling, leisure time",Once a week
+131,"While Traveling, Workout session, leisure time",Rarely
+132,"While Traveling, leisure time",Never
+133,leisure time,Never
+134,leisure time,Never
+135,"While Traveling, Workout session, leisure time",Never
+136,"While Traveling, Workout session",Several times a week
+137,"While Traveling, Workout session, leisure time",Never
+138,leisure time,Rarely
+139,leisure time,Never
+140,"While Traveling, leisure time",Rarely
+141,While Traveling,Daily
+142,leisure time,Several times a week
+143,leisure time,Rarely
+144,"While Traveling, Workout session, leisure time",Rarely
+145,"Workout session, leisure time",Rarely
+146,While Traveling,Rarely
+147,"While Traveling, leisure time",Rarely
+148,"Office hours, While Traveling, leisure time",Never
+149,leisure time,Rarely
+150,"While Traveling, Workout session, leisure time",Several times a week
+151,"Office hours, While Traveling, leisure time",Never
+152,Workout session,Rarely
+153,While Traveling,Never
+154,leisure time,Rarely
+155,Study Hours,Several times a week
+156,leisure time,Rarely
+157,leisure time,Rarely
+158,While Traveling,Rarely
+159,"While Traveling, leisure time",Never
+160,"While Traveling, Workout session",Daily
+161,"Office hours, While Traveling",Several times a week
+162,"While Traveling, leisure time",Never
+163,"While Traveling, Workout session",Rarely
+164,leisure time,Rarely
+165,"While Traveling, leisure time",Several times a week
+166,While Traveling,Once a week
+167,"While Traveling, Workout session",Once a week
+168,While Traveling,Once a week
+169,While Traveling,Once a week
+170,"While Traveling, leisure time",Once a week
+171,While Traveling,Several times a week
+172,Workout session,Several times a week
+173,"Study Hours, While Traveling",Several times a week
+174,"Study Hours, While Traveling",Once a week
+175,Workout session,Once a week
+176,Workout session,Once a week
+177,"While Traveling, Workout session",Several times a week
+178,"While Traveling, leisure time",Once a week
+179,"Study Hours, Workout session",Once a week
+180,While Traveling,Once a week
+181,"Study Hours, Workout session",Rarely
+182,While Traveling,Once a week
+183,Workout session,Rarely
+184,"Study Hours, Workout session",Rarely
+185,While Traveling,Several times a week
+186,While Traveling,Once a week
+187,While Traveling,Once a week
+188,leisure time,Never
+189,While Traveling,Rarely
+190,While Traveling,Rarely
+191,"While Traveling, leisure time",Never
+192,"While Traveling, Workout session, leisure time",Several times a week
+193,leisure time,Rarely
+194,While Traveling,Several times a week
+195,"While Traveling, leisure time",Never
+196,leisure time,Rarely
+197,leisure time,Rarely
+198,While Traveling,Rarely
+199,"While Traveling, leisure time",Never
+200,leisure time,Rarely
+201,"Office hours, While Traveling",Never
+202,"Office hours, Study Hours, While Traveling, leisure time",Rarely
+203,"While Traveling, Workout session, leisure time",Never
+204,While Traveling,Rarely
+205,"Study Hours, While Traveling, leisure time",Never
+206,"While Traveling, leisure time",Rarely
+207,"While Traveling, Workout session",Never
+208,leisure time,Daily
+209,"While Traveling, Workout session, leisure time",Rarely
+210,While Traveling,Rarely
+211,"Study Hours, While Traveling, Workout session, leisure time",Once a week
+212,leisure time,Never
+213,leisure time,Never
+214,"Study Hours, While Traveling",Rarely
+215,"While Traveling, Workout session",Never
+216,"Office hours, While Traveling, Workout session",Never
+217,"While Traveling, leisure time",Never
+218,While Traveling,Never
+219,leisure time,Rarely
+220,While Traveling,Daily
+221,leisure time,Rarely
+222,"Office hours, leisure time",Several times a week
+223,Workout session,Rarely
+224,leisure time,Once a week
+225,leisure time,Never
+226,"While Traveling, leisure time",Never
+227,While Traveling,Daily
+228,While Traveling,Daily
+229,"Office hours, Workout session",Never
+230,While Traveling,Never
+231,Workout session,Daily
+232,While Traveling,Rarely
+233,While Traveling,Once a week
+234,"Study Hours, While Traveling, leisure time",Rarely
+235,While Traveling,Never
+236,"While Traveling, Workout session",Several times a week
+237,"While Traveling, Workout session, leisure time",Several times a week
+238,leisure time,Never
+239,leisure time,Once a week
+240,Workout session,Once a week
+241,"Office hours, Workout session",Never
+242,While Traveling,Never
+243,While Traveling,Rarely
+244,"While Traveling, leisure time",Rarely
+245,leisure time,Never
+246,leisure time,Never
+247,While Traveling,Rarely
+248,Study Hours,Rarely
+249,"Office hours, Workout session",Several times a week
+250,"Office hours, Study Hours, While Traveling",Rarely
+251,While Traveling,Never
+252,"While Traveling, Workout session, leisure time",Rarely
+253,"While Traveling, leisure time",Once a week
+254,"Office hours, Study Hours, While Traveling, Workout session, leisure time",Rarely
+255,Random ,Rarely
+256,"Office hours, While Traveling, Workout session",Never
+257,Workout session,Rarely
+258,"While Traveling, Workout session, leisure time",Rarely
+259,Office hours,Never
+260,While Traveling,Rarely
+261,"Office hours, Study Hours, While Traveling, Workout session, leisure time",Once a week
+262,"While Traveling, Workout session, leisure time",Never
+263,"While Traveling, Workout session, leisure time",Daily
+264,leisure time,Once a week
+265,"Study Hours, Workout session, leisure time",Rarely
+266,"Study Hours, While Traveling",Several times a week
+267,"While Traveling, Workout session, leisure time",Rarely
+268,"While Traveling, Workout session, leisure time",Rarely
+269,While Traveling,Rarely
+270,While Traveling,Rarely
+271,"While Traveling, leisure time",Several times a week
+272,"While Traveling, Workout session, leisure time",Never
+273,Workout session,Several times a week
+274,While Traveling,Once a week
+275,While Traveling,Once a week
+276,Study Hours,Once a week
+277,While Traveling,Several times a week
+278,While Traveling,Once a week
+279,Study Hours,Several times a week
+280,"While Traveling, Workout session, leisure time",Daily
+281,Workout session,Several times a week
+282,Workout session,Once a week
+283,"Study Hours, While Traveling, leisure time",Once a week
+284,"While Traveling, Workout session, leisure time",Several times a week
+285,"Study Hours, While Traveling, Workout session",Several times a week
+286,"Study Hours, While Traveling, Workout session",Once a week
+287,"Office hours, Study Hours, While Traveling",Several times a week
+288,"Study Hours, While Traveling, Workout session",Once a week
+289,"Study Hours, While Traveling, Workout session",Several times a week
+290,"Office hours, Study Hours, Workout session",Several times a week
+291,"Office hours, Study Hours, While Traveling",Several times a week
+292,"Study Hours, While Traveling",Rarely
+293,While Traveling,Once a week
+294,While Traveling,Once a week
+295,"Study Hours, While Traveling, Workout session",Once a week
+296,While Traveling,Several times a week
+297,Workout session,Several times a week
+298,"Study Hours, While Traveling, Workout session",Once a week
+299,Workout session,Several times a week
+300,"While Traveling, Workout session",Once a week
+301,While Traveling,Rarely
+302,While Traveling,Once a week
+303,Study Hours,Once a week
+304,"Office hours, While Traveling, Workout session",Never
+305,While Traveling,Several times a week
+306,While Traveling,Once a week
+307,"Office hours, Study Hours, While Traveling",Several times a week
+308,Office hours,Once a week
+309,Workout session,Several times a week
+310,"Office hours, While Traveling, Workout session",Once a week
+311,"Study Hours, While Traveling, Workout session",Once a week
+312,"Study Hours, Workout session",Several times a week
+313,Workout session,Several times a week
+314,"Office hours, Study Hours, While Traveling",Several times a week
+315,While Traveling,Once a week
+316,While Traveling,Several times a week
+317,While Traveling,Once a week
+318,Workout session,Once a week
+319,While Traveling,Once a week
+320,While Traveling,Once a week
+321,"While Traveling, leisure time",Once a week
+322,leisure time,Rarely
+323,leisure time,Never
+324,"While Traveling, leisure time",Several times a week
+325,leisure time,Never
+326,"Study Hours, While Traveling, leisure time",Daily
+327,leisure time,Never
+328,While Traveling,Several times a week
+329,"Office hours, Study Hours, While Traveling",Rarely
+330,"While Traveling, Before bed ",Never
+331,"While Traveling, leisure time",Never
+332,"While Traveling, leisure time",Never
+333,"While Traveling, leisure time",Rarely
+334,"Office hours, While Traveling, Workout session",Never
+335,"While Traveling, Workout session, leisure time",Rarely
+336,Office hours,Rarely
+337,leisure time,Rarely
+338,leisure time,Rarely
+339,Workout session,Rarely
+340,While Traveling,Several times a week
+341,"Study Hours, While Traveling",Never
+342,"Office hours, Study Hours, While Traveling, Workout session",Once a week
+343,"Office hours, While Traveling",Rarely
+344,"While Traveling, Workout session, leisure time",Rarely
+345,"Office hours, While Traveling, leisure time",Rarely
+346,While Traveling,Never
+347,While Traveling,Rarely
+348,"Office hours, While Traveling",Rarely
+349,"Study Hours, While Traveling, leisure time",Rarely
+350,While Traveling,Never
+351,While Traveling,Once a week
+352,leisure time,Rarely
+353,"Study Hours, Workout session, leisure time",Rarely
+354,"While Traveling, leisure time",Several times a week
+355,While Traveling,Rarely
+356,While Traveling,Several times a week
+357,While Traveling,Rarely
+358,"Office hours, Study Hours, While Traveling, leisure time",Rarely
+359,"While Traveling, Workout session, leisure time",Rarely
+360,"Study Hours, While Traveling, Workout session, leisure time",Rarely
+361,"Office hours, Study Hours, While Traveling, Workout session, leisure time",Rarely
+362,leisure time,Never
+363,While Traveling,Never
+364,"Office hours, While Traveling, leisure time",Rarely
+365,"Office hours, While Traveling, Workout session, leisure time",Never
+366,"Office hours, While Traveling",Rarely
+367,While Traveling,Never
+368,"While Traveling, leisure time",Rarely
+369,While Traveling,Rarely
+370,leisure time,Never
+371,"While Traveling, leisure time",Never
+372,While Traveling,Rarely
+373,"While Traveling, Workout session",Never
+374,"Office hours, Study Hours, While Traveling, leisure time",Rarely
+375,"Study Hours, While Traveling, leisure time",Rarely
+376,"While Traveling, leisure time",Rarely
+377,leisure time,Rarely
+378,leisure time,Rarely
+379,"While Traveling, leisure time",Rarely
+380,"While Traveling, Workout session, leisure time",Several times a week
+381,While Traveling,Several times a week
+382,leisure time,Never
+383,"Office hours, Study Hours, While Traveling, Workout session, leisure time, ",Rarely
+384,While Traveling,Rarely
+385,"Study Hours, While Traveling, Workout session, leisure time",Never
+386,Office hours,Rarely
+387,"Office hours, Study Hours, While Traveling, Workout session, leisure time",Never
+388,"Office hours, Study Hours, While Traveling, Workout session, leisure time",Rarely
+389,"While Traveling, leisure time",Never
+390,While Traveling,Never
+391,leisure time,Several times a week
+392,While Traveling,Rarely
+393,Workout session,Never
+394,"Office hours, Study Hours, While Traveling, Workout session, leisure time",Never
+395,"Office hours, While Traveling, leisure time",Rarely
+396,"Office hours, leisure time",Rarely
+397,leisure time,Once a week
+398,"While Traveling, leisure time",Once a week
+399,"Office hours, While Traveling",Never
+400,leisure time,Never
+401,"Study Hours, While Traveling, leisure time",Never
+402,leisure time,Rarely
+403,While Traveling,Rarely
+404,"While Traveling, Workout session",Rarely
+405,While Traveling,Never
+406,leisure time,Never
+407,While Traveling,Once a week
+408,"Office hours, leisure time",Rarely
+409,leisure time,Rarely
+410,"Office hours, While Traveling, Workout session, leisure time",Rarely
+411,"While Traveling, leisure time",Once a week
+412,While Traveling,Daily
+413,leisure time,Rarely
+414,While Traveling,Once a week
+415,Workout session,Several times a week
+416,While Traveling,Rarely
+417,"While Traveling, Workout session",Never
+418,"While Traveling, leisure time",Never
+419,"While Traveling, leisure time",Rarely
+420,"While Traveling, Workout session, leisure time",Once a week
+421,While Traveling,Rarely
+422,leisure time,Never
+423,"Office hours, While Traveling, leisure time",Rarely
+424,While Traveling,Once a week
+425,"While Traveling, leisure time",Rarely
+426,"Workout session, leisure time",Never
+427,"Workout session, leisure time",Never
+428,While Traveling,Never
+429,"Study Hours, Workout session, leisure time",Never
+430,"While Traveling, leisure time",Several times a week
+431,While Traveling,Rarely
+432,"While Traveling, leisure time",Rarely
+433,Study Hours,Never
+434,"While Traveling, Workout session, leisure time",Rarely
+435,leisure time,Rarely
+436,"While Traveling, leisure time",Once a week
+437,While Traveling,Rarely
+438,leisure time,Several times a week
+439,"While Traveling, leisure time",Rarely
+440,leisure time,Rarely
+441,"Office hours, While Traveling, ",Several times a week
+442,"While Traveling, Workout session, leisure time",Rarely
+443,"While Traveling, Workout session, leisure time",Never
+444,"While Traveling, Workout session, leisure time",Rarely
+445,"While Traveling, Workout session, leisure time",Once a week
+446,"Office hours, leisure time",Never
+447,leisure time,Rarely
+448,leisure time,Rarely
+449,"Office hours, leisure time",Never
+450,"While Traveling, Workout session, leisure time",Never
+451,"While Traveling, Workout session, leisure time",Once a week
+452,leisure time,Never
+453,leisure time,Rarely
+454,"Office hours, While Traveling, leisure time",Rarely
+455,leisure time,Never
+456,"While Traveling, Workout session, leisure time",Rarely
+457,leisure time,Rarely
+458,While Traveling,Rarely
+459,leisure time,Rarely
+460,"Office hours, While Traveling",Rarely
+461,leisure time,Never
+462,"While Traveling, Workout session, leisure time",Never
+463,"While Traveling, Workout session, leisure time",Rarely
+464,leisure time,Rarely
+465,leisure time,Rarely
+466,Study Hours,Once a week
+467,"Study Hours, While Traveling",Several times a week
+468,While Traveling,Several times a week
+469,While Traveling,Several times a week
+470,While Traveling,Once a week
+471,While Traveling,Once a week
+472,While Traveling,Once a week
+473,While Traveling,Rarely
+474,While Traveling,Once a week
+475,"Study Hours, Workout session",Once a week
+476,Study Hours,Rarely
+477,Workout session,Rarely
+478,Workout session,Rarely
+479,Workout session,Rarely
+480,Workout session,Once a week
+481,"Study Hours, leisure time",Once a week
+482,While Traveling,Rarely
+483,"Study Hours, While Traveling",Rarely
+484,Workout session,Rarely
+485,"Study Hours, While Traveling, leisure time",Once a week
+486,"Study Hours, While Traveling, leisure time",Rarely
+487,"Office hours, Study Hours, Workout session",Several times a week
+488,Study Hours,Once a week
+489,Workout session,Rarely
+490,While Traveling,Several times a week
+491,"Office hours, While Traveling, Workout session",Several times a week
+492,leisure time,Rarely
+493,Study Hours,Several times a week
+494,While Traveling,Rarely
+495,Workout session,Rarely
+496,leisure time,Rarely
+497,Study Hours,Several times a week
+498,While Traveling,Rarely
+499,"Study Hours, Workout session",Several times a week
+500,While Traveling,Once a week
+501,"Office hours, While Traveling",Several times a week
+502,"While Traveling, leisure time",Once a week
+503,While Traveling,Rarely
+504,Study Hours,Rarely
+505,Study Hours,Several times a week
+506,"Office hours, While Traveling",Rarely
+507,Workout session,Rarely
+508,"Office hours, Study Hours, While Traveling",Rarely
+509,While Traveling,Rarely
+510,"Study Hours, leisure time",Rarely
+511,Study Hours,Rarely
+512,Office hours,Rarely
+513,"While Traveling, Workout session",Once a week
+514,"Study Hours, While Traveling, leisure time",Never
+515,While Traveling,Rarely
+516,While Traveling,Rarely
+517,"While Traveling, Workout session, leisure time",Rarely
+518,leisure time,Never
+519,"Workout session, leisure time",Several times a week
+520,"Office hours,Study Hours, While Traveling, leisure time",Never
